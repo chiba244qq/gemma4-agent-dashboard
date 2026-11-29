@@ -190,38 +190,38 @@ def main():
         "discussions": topics,
         "pipeline": [
             {
-                "version": "V37 Idris-V31 (T=1.0, top_k=64)",
-                "ref": 58985238,
+                "version": "V37 Idris-V31 (T=0.2)",
+                "ref": 59077540,
                 "status": "RUNNING (PENDING)",
                 "status_color": "emerald",
-                "badge": "本番採点中（Ref 58985238）",
-                "target_date": "2026-11-27 15:14 JST 投入（評価完了待ち）",
-                "expected_score": "0.20 壁突破狙い（L4 2回連続 33.3% / タイムアウト 0 件）",
-                "objective": "Idris V31 の簡潔規律（One check, one repair, then submit）と T=1.0 / top_k=64 探索の 32k 本番環境での検証",
+                "badge": "本番採点中（Ref 59077540）",
+                "target_date": "2026-11-29 10:00 JST 投入（評価完了待ち）",
+                "expected_score": "0.20 壁突破狙い（L4 6問 50.0% / Gate PASS）",
+                "objective": "V37 Idris V31 規律（本番 0.18 実績）を低温度 T=0.2 で実行し、さらなる安定性・上積みを検証",
                 "benefits": [
-                    "L4 12問診断で 2 回連続 33.3%（4/12 PASS）を記録し、同環境での V9（25.0%）・V35（25.0%）を上回る安定性",
-                    "タイムアウト 0 件（V9 は 4 件・V35 は 2 件）、Avg Step Latency 25.88s〜27.65s と軽量",
-                    "Gate 1（vLLM パーサー純粋性）& Gate 2（Colab L4 6/6 test_patch=100%, 33.3% PASS）通過済"
-                ],
-                "risks": "Colab L4（3,584 トークン制限・4bit 量子化）上での検証であり、本番（32,768 トークン・高分散 Public LB）での優位再現は未確定",
-                "condition": "現在 Kaggle 評価キューで採点進行中（確定スコア待ち）"
-            },
-            {
-                "version": "V37 Idris-V31 (T=0.2, Gate PASS 待機中)",
-                "ref": None,
-                "status": "READY (GATE PASS)",
-                "status_color": "sky",
-                "badge": "L4 50.0% (3/6) Gate PASS",
-                "target_date": "2026-11-28 09:57 JST L4 検証完了（次提出候補）",
-                "expected_score": "0.20 壁突破狙い（L4 6問で 50.0% vs T=1.0 33.3%）",
-                "objective": "V37 Idris V31 規律を低温度 T=0.2（決定論寄り）で実行した際の精度・編集確定率の検証",
-                "benefits": [
-                    "L4 6問（colab_v37_t02_verify.ipynb）で True Pass Rate 50.0%（3/6: rich_3718, rich_3882, rich_3278 突破）を記録（同 6問での T=1.0 版は 33.3%）",
+                    "L4 6問（colab_v37_t02_verify.ipynb）で True Pass Rate 50.0%（3/6: rich_3718, rich_3882, rich_3278 突破）を記録",
                     "Avg 1st Edit Turn 6.8 ターン、Patch Rate 66.7%、Test Patch OK 100.0%",
                     "submission_v37_idris_v31_t02.zip で Gate 1 & Gate 2 PASS 確認済"
                 ],
                 "risks": "6問の小サンプルかつ L4 (3,584 tok 切り詰め 25回) 上の結果であり、rich_4077 で 1件タイムアウト（528.89s）が発生している点には注意が必要",
-                "condition": "Ref 58985238（V37_T10_TopK64）の Pending 解除次第、次手として提出可能"
+                "condition": "現在 Kaggle 評価キューで採点進行中（確定スコア待ち）"
+            },
+            {
+                "version": "V37 Idris-V31 (T=1.0, top_k=64)",
+                "ref": 58985238,
+                "status": "COMPLETE (0.18)",
+                "status_color": "sky",
+                "badge": "本番 0.18 達成（Ref 58985238）",
+                "target_date": "2026-11-27 15:14 JST 投入 → 11-29 確定 (0.18)",
+                "expected_score": "Public 0.18（自己 2 番手タイ / 最終提出有力候補）",
+                "objective": "Idris V31 の簡潔規律（One check, one repair, then submit）と T=1.0 / top_k=64 探索の 32k 本番環境での検証",
+                "benefits": [
+                    "本番 32k 環境で V35（0.12 / 0.15）から明確に回復し、0.18 を達成",
+                    "L4 12問診断でも 2 回連続 33.3%（4/12 PASS）・タイムアウト 0 件と安定",
+                    "最終提出 2 枠の有力候補（V9 0.20 との組み合わせ筆頭）"
+                ],
+                "risks": "Public LB（58問）の分散 ±0.03〜0.08 により、Private での同スコア再現は保証されない",
+                "condition": "完了（Ref 59077540 の結果を見て最終 2 枠を決定）"
             },
             {
                 "version": "V38 Idris-Edit-Hardened (L4 A/B 完了)",
