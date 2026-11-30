@@ -1,8 +1,20 @@
 [
   {
+    "id": "JUNIOR_FRIENDLY_SUMMARY",
+    "file": "docs/JUNIOR_FRIENDLY_SUMMARY.md",
+    "order": 0,
+    "status": "active",
+    "step_label": "GUIDE: やさしい図解まとめ（最新）",
+    "date": "2026-11-30 (新規追加)",
+    "title": "中学生でもわかる！Gemma 4 AIプログラミング大会・総まとめガイド",
+    "badge": "やさしい図解",
+    "badge_color": "emerald",
+    "summary": "大会の目的・ぶつかった3つの壁（メモ帳の広さ・時間切れNO_DIFF・スコアのブレ）・これまで試した工夫（V9/Gate/V32/V35/V37）と最終提出2本の選び方を、図解つきでわかりやすく解説。"
+  },
+  {
     "id": "VERSION_COMPARISON_20261124",
     "file": "docs/VERSION_COMPARISON_20261124.md",
-    "order": 0,
+    "order": 1,
     "status": "active",
     "step_label": "LATEST: 11/24 比較検証総括",
     "date": "2026-11-24 (新規追加)",
