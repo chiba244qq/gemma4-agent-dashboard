@@ -1,14 +1,7 @@
 {
-  "last_updated_utc": "2026-11-30 01:04:04 UTC",
-  "last_updated_jst": "2026-11-30 10:04:04 JST",
-  "active_job": {
-    "ref": 59077540,
-    "description": "V37 Idris-V31 Discipline (T=0.2, Think2048, 8m/120s/40calls) - Gate PASS (L4 50.0%)",
-    "start_jst": "2026-11-29 09:59:59 JST",
-    "elapsed_hours": 24.1,
-    "progress_pct": 86.0,
-    "est_completion_jst": "2026-11-30 13:59:59 JST"
-  },
+  "last_updated_utc": "2026-11-30 10:59:33 UTC",
+  "last_updated_jst": "2026-11-30 19:59:33 JST",
+  "active_job": null,
   "my_team": {
     "rank": 314,
     "team_name": "Tsuyoshi Chiba",
@@ -291,8 +284,8 @@
       "ref": 59077540,
       "date_utc": "2026-11-29 00:59:59 UTC",
       "date_jst": "2026-11-29 09:59:59 JST",
-      "status": "PENDING",
-      "score": null,
+      "status": "COMPLETE",
+      "score": 0.17,
       "description": "V37 Idris-V31 Discipline (T=0.2, Think2048, 8m/120s/40calls) - Gate PASS (L4 50.0%)",
       "error": ""
     },
@@ -565,33 +558,9 @@
       "id": 760471,
       "title": "11/18/26 Update on Submission Queue",
       "votes": 12,
-      "comments": 41,
+      "comments": 42,
       "author": "",
       "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/760471"
-    },
-    {
-      "id": 747519,
-      "title": "Update on \"Kaggle Error\" Submissions & Queue Delays",
-      "votes": 46,
-      "comments": 158,
-      "author": "",
-      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/747519"
-    },
-    {
-      "id": 743007,
-      "title": "Welcome to the Gemma 4 Developer Agent Competition",
-      "votes": 12,
-      "comments": 12,
-      "author": "",
-      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/743007"
-    },
-    {
-      "id": 748287,
-      "title": "New Gemma 4 Models Available: 12B, E4B, and E2B",
-      "votes": 43,
-      "comments": 40,
-      "author": "",
-      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/748287"
     },
     {
       "id": 751104,
@@ -602,12 +571,36 @@
       "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/751104"
     },
     {
+      "id": 748287,
+      "title": "New Gemma 4 Models Available: 12B, E4B, and E2B",
+      "votes": 43,
+      "comments": 40,
+      "author": "",
+      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/748287"
+    },
+    {
+      "id": 747519,
+      "title": "Update on \"Kaggle Error\" Submissions & Queue Delays",
+      "votes": 46,
+      "comments": 158,
+      "author": "",
+      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/747519"
+    },
+    {
       "id": 745998,
       "title": "Note on Code Graphs for Async Functions",
       "votes": 8,
       "comments": 0,
       "author": "",
       "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/745998"
+    },
+    {
+      "id": 743007,
+      "title": "Welcome to the Gemma 4 Developer Agent Competition",
+      "votes": 12,
+      "comments": 12,
+      "author": "",
+      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/743007"
     },
     {
       "id": 742815,
@@ -618,28 +611,28 @@
       "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/742815"
     },
     {
-      "id": 762916,
-      "title": "Submission still running at the deadline: will it be scored, and will I be able to select it for submission ?",
-      "votes": 2,
-      "comments": 5,
+      "id": 763236,
+      "title": "Persona verification declined twice, need help before the deadline",
+      "votes": 0,
+      "comments": 0,
       "author": "",
-      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/762916"
+      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/763236"
     },
     {
-      "id": 761004,
-      "title": "Byte-identical resubmission scored 0.00 (COMPLETE, no error)",
-      "votes": 5,
-      "comments": 16,
+      "id": 763234,
+      "title": "Huge thank you to the organizers :) ",
+      "votes": 0,
+      "comments": 1,
       "author": "",
-      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/761004"
+      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/763234"
     },
     {
-      "id": 762302,
-      "title": "Local eval kit: 124/129 gold patches resolve locally, plus a one-cell fix for Kaggle notebooks (74 -> 114/129)",
-      "votes": 4,
-      "comments": 9,
+      "id": 763133,
+      "title": "Submission still scoring and blocking new submissions",
+      "votes": 0,
+      "comments": 1,
       "author": "",
-      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/762302"
+      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/763133"
     },
     {
       "id": 762931,
@@ -650,9 +643,17 @@
       "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/762931"
     },
     {
+      "id": 762916,
+      "title": "Submission still running at the deadline: will it be scored, and will I be able to select it for submission ?",
+      "votes": 3,
+      "comments": 5,
+      "author": "",
+      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/762916"
+    },
+    {
       "id": 762793,
       "title": " Request to extend the final deadline (scoring delays + open harness issues)",
-      "votes": 13,
+      "votes": 14,
       "comments": 7,
       "author": "",
       "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/762793"
@@ -664,14 +665,6 @@
       "comments": 0,
       "author": "",
       "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/762765"
-    },
-    {
-      "id": 762571,
-      "title": "Have the per task timeouts been silently set to 6 mins?",
-      "votes": 2,
-      "comments": 3,
-      "author": "",
-      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/762571"
     },
     {
       "id": 762632,
