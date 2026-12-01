@@ -190,38 +190,54 @@ def main():
         "discussions": topics,
         "pipeline": [
             {
-                "version": "V37 Idris-V31 (T=0.2)",
-                "ref": 59077540,
+                "version": "V39 Idris-V31 Eval-240 (T=1.0, top_k=64)",
+                "ref": 59182400,
                 "status": "RUNNING (PENDING)",
                 "status_color": "emerald",
-                "badge": "本番採点中（Ref 59077540）",
-                "target_date": "2026-11-29 10:00 JST 投入（評価完了待ち）",
-                "expected_score": "0.20 壁突破狙い（L4 6問 50.0% / Gate PASS）",
-                "objective": "V37 Idris V31 規律（本番 0.18 実績）を低温度 T=0.2 で実行し、さらなる安定性・上積みを検証",
+                "badge": "本番採点中（Ref 59182400）",
+                "target_date": "2026-12-01 09:35 JST 投入（評価完了待ち）",
+                "expected_score": "0.20 壁突破狙い（L4 4問 50.0% / Patch Rate 100.0%）",
+                "objective": "本番 0.18 実績の V37_T10_TopK64 をベースに、eval_config.yaml のみ timeout_seconds: 240, max_tool_calls: 28, max_turns: 32 へ最適化",
                 "benefits": [
-                    "L4 6問（colab_v37_t02_verify.ipynb）で True Pass Rate 50.0%（3/6: rich_3718, rich_3882, rich_3278 突破）を記録",
-                    "Avg 1st Edit Turn 6.8 ターン、Patch Rate 66.7%、Test Patch OK 100.0%",
-                    "submission_v37_idris_v31_t02.zip で Gate 1 & Gate 2 PASS 確認済"
+                    "Phase 2 採点テストのタイムアウト防止（timeout_seconds=240）と 12h 全体枠超過の抑止（28 calls / 32 turns）を両立",
+                    "Colab L4 4問（colab_v39_eval240_verify.ipynb）で True Pass Rate 50.0%（2/4）、Patch Rate 100.0%、20.59s/step を記録",
+                    "Gate 1 & Gate 2 PASS 確認済"
                 ],
-                "risks": "6問の小サンプルかつ L4 (3,584 tok 切り詰め 25回) 上の結果であり、rich_4077 で 1件タイムアウト（528.89s）が発生している点には注意が必要",
-                "condition": "現在 Kaggle 評価キューで採点進行中（確定スコア待ち）"
+                "risks": "4問の小サンプルかつ L4 上の事前確認であり、締切（12/3 08:59 JST）までにキュー完了するかの時間勝負",
+                "condition": "現在 Kaggle 評価キューで採点進行中（暫定最終枠は V9 0.20 + V37_T10 0.18 を選択済）"
+            },
+            {
+                "version": "V37 Idris-V31 (T=0.2)",
+                "ref": 59077540,
+                "status": "COMPLETE (0.17)",
+                "status_color": "sky",
+                "badge": "本番 0.17 確定（Ref 59077540）",
+                "target_date": "2026-11-29 10:00 JST 投入 → 11-30 確定 (0.17)",
+                "expected_score": "Public 0.17（V37 系統の安定再現を確認）",
+                "objective": "V37 Idris V31 規律を低温度 T=0.2 で実行した際の再現性確認",
+                "benefits": [
+                    "L4 6問 50.0%（Gate PASS）を経て、本番でも 0.17 に安定着地（T=1.0 の 0.18 と 1 問差以内）",
+                    "V35（0.12 / 0.15）に対して V37 規律の優位を裏付け"
+                ],
+                "risks": "T=1.0 版（0.18）をわずかに下回ったため、現状は控え候補",
+                "condition": "完了（控え候補）"
             },
             {
                 "version": "V37 Idris-V31 (T=1.0, top_k=64)",
                 "ref": 58985238,
-                "status": "COMPLETE (0.18)",
-                "status_color": "sky",
-                "badge": "本番 0.18 達成（Ref 58985238）",
+                "status": "SELECTED (0.18)",
+                "status_color": "indigo",
+                "badge": "最終枠選択中（Ref 58985238: 0.18）",
                 "target_date": "2026-11-27 15:14 JST 投入 → 11-29 確定 (0.18)",
-                "expected_score": "Public 0.18（自己 2 番手タイ / 最終提出有力候補）",
+                "expected_score": "Public 0.18（V9 0.20 とともに最終提出 2 枠に選択中）",
                 "objective": "Idris V31 の簡潔規律（One check, one repair, then submit）と T=1.0 / top_k=64 探索の 32k 本番環境での検証",
                 "benefits": [
                     "本番 32k 環境で V35（0.12 / 0.15）から明確に回復し、0.18 を達成",
                     "L4 12問診断でも 2 回連続 33.3%（4/12 PASS）・タイムアウト 0 件と安定",
-                    "最終提出 2 枠の有力候補（V9 0.20 との組み合わせ筆頭）"
+                    "V9 Ultimate（Ref 57774882, 0.20）とともに最終提出 2/2 に暫定選択済"
                 ],
                 "risks": "Public LB（58問）の分散 ±0.03〜0.08 により、Private での同スコア再現は保証されない",
-                "condition": "完了（Ref 59077540 の結果を見て最終 2 枠を決定）"
+                "condition": "最終提出選択中（Ref 59182400 V39 の結果次第で入替検討）"
             },
             {
                 "version": "V38 Idris-Edit-Hardened (L4 A/B 完了)",
