@@ -1,6 +1,6 @@
 {
-  "last_updated_utc": "2026-12-02 07:21:02 UTC",
-  "last_updated_jst": "2026-12-02 16:21:02 JST",
+  "last_updated_utc": "2026-12-02 13:31:56 UTC",
+  "last_updated_jst": "2026-12-02 22:31:56 JST",
   "active_job": null,
   "my_team": {
     "rank": 314,
@@ -571,20 +571,20 @@
       "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/751104"
     },
     {
-      "id": 748287,
-      "title": "New Gemma 4 Models Available: 12B, E4B, and E2B",
-      "votes": 43,
-      "comments": 41,
-      "author": "",
-      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/748287"
-    },
-    {
       "id": 747519,
       "title": "Update on \"Kaggle Error\" Submissions & Queue Delays",
       "votes": 47,
       "comments": 159,
       "author": "",
       "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/747519"
+    },
+    {
+      "id": 748287,
+      "title": "New Gemma 4 Models Available: 12B, E4B, and E2B",
+      "votes": 43,
+      "comments": 41,
+      "author": "",
+      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/748287"
     },
     {
       "id": 743007,
@@ -611,36 +611,52 @@
       "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/742815"
     },
     {
+      "id": 756051,
+      "title": "Tool-call serialization issue: edit_file repeatedly emitted without old_string",
+      "votes": 1,
+      "comments": 1,
+      "author": "",
+      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/756051"
+    },
+    {
+      "id": 764099,
+      "title": "Thank you for a great competition! (and a quick question on the 24h+ scoring queue)",
+      "votes": 7,
+      "comments": 1,
+      "author": "",
+      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/764099"
+    },
+    {
+      "id": 762916,
+      "title": "Submission still running at the deadline: will it be scored, and will I be able to select it for submission ?",
+      "votes": 4,
+      "comments": 8,
+      "author": "",
+      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/762916"
+    },
+    {
+      "id": 763529,
+      "title": "Final submission selection when scoring finishes after the deadline",
+      "votes": 11,
+      "comments": 2,
+      "author": "",
+      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/763529"
+    },
+    {
+      "id": 761004,
+      "title": "Byte-identical resubmission scored 0.00 (COMPLETE, no error)",
+      "votes": 5,
+      "comments": 19,
+      "author": "",
+      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/761004"
+    },
+    {
       "id": 763777,
       "title": "The public benchmark",
       "votes": 6,
       "comments": 5,
       "author": "",
       "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/763777"
-    },
-    {
-      "id": 763234,
-      "title": "Huge thank you to the organizers :) ",
-      "votes": 6,
-      "comments": 6,
-      "author": "",
-      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/763234"
-    },
-    {
-      "id": 762793,
-      "title": " Request to extend the final deadline (scoring delays + open harness issues)",
-      "votes": 17,
-      "comments": 7,
-      "author": "",
-      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/762793"
-    },
-    {
-      "id": 763529,
-      "title": "Final submission selection when scoring finishes after the deadline",
-      "votes": 7,
-      "comments": 1,
-      "author": "",
-      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/763529"
     },
     {
       "id": 760014,
@@ -651,28 +667,12 @@
       "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/760014"
     },
     {
-      "id": 762916,
-      "title": "Submission still running at the deadline: will it be scored, and will I be able to select it for submission ?",
-      "votes": 3,
-      "comments": 7,
+      "id": 763946,
+      "title": "Is it actually possible to achieve 0.25???",
+      "votes": 0,
+      "comments": 1,
       "author": "",
-      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/762916"
-    },
-    {
-      "id": 762302,
-      "title": "Local eval kit: 124/129 gold patches resolve locally, plus a one-cell fix for Kaggle notebooks (74 -> 114/129)",
-      "votes": 5,
-      "comments": 10,
-      "author": "",
-      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/762302"
-    },
-    {
-      "id": 762442,
-      "title": "Why has nobody broken 0.24 yet?",
-      "votes": 9,
-      "comments": 5,
-      "author": "",
-      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/762442"
+      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/763946"
     }
   ],
   "pipeline": [
