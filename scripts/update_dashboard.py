@@ -192,19 +192,19 @@ def main():
             {
                 "version": "V39 Idris-V31 Eval-240 (T=1.0, top_k=64)",
                 "ref": 59182400,
-                "status": "RUNNING (PENDING)",
+                "status": "SELECTED (0.18)",
                 "status_color": "emerald",
-                "badge": "本番採点中（Ref 59182400）",
-                "target_date": "2026-12-01 09:35 JST 投入（評価完了待ち）",
-                "expected_score": "0.20 壁突破狙い（L4 4問 50.0% / Patch Rate 100.0%）",
+                "badge": "最終枠選択中（Ref 59182400: 0.18）",
+                "target_date": "2026-12-01 09:35 JST 投入 → 12-02 確定 (0.18)",
+                "expected_score": "Public 0.18（V9 0.20 とともに最終提出 2/2 に選択済）",
                 "objective": "本番 0.18 実績の V37_T10_TopK64 をベースに、eval_config.yaml のみ timeout_seconds: 240, max_tool_calls: 28, max_turns: 32 へ最適化",
                 "benefits": [
+                    "V37_T10 (0.18) / V37_T02 (0.17) に続き 3 連続 0.17〜0.18 帯で 0.18 を再現",
                     "Phase 2 採点テストのタイムアウト防止（timeout_seconds=240）と 12h 全体枠超過の抑止（28 calls / 32 turns）を両立",
-                    "Colab L4 4問（colab_v39_eval240_verify.ipynb）で True Pass Rate 50.0%（2/4）、Patch Rate 100.0%、20.59s/step を記録",
-                    "Gate 1 & Gate 2 PASS 確認済"
+                    "V9 Ultimate（Ref 57774882, 0.20）とともに最終提出 2/2 に選択済"
                 ],
-                "risks": "4問の小サンプルかつ L4 上の事前確認であり、締切（12/3 08:59 JST）までにキュー完了するかの時間勝負",
-                "condition": "現在 Kaggle 評価キューで採点進行中（暫定最終枠は V9 0.20 + V37_T10 0.18 を選択済）"
+                "risks": "Private テストでも ±0.03〜0.08 のサンプリング分散自体は残る",
+                "condition": "最終提出 2 枠に確定（V9 0.20 + V39 0.18）"
             },
             {
                 "version": "V37 Idris-V31 (T=0.2)",
@@ -225,19 +225,18 @@ def main():
             {
                 "version": "V37 Idris-V31 (T=1.0, top_k=64)",
                 "ref": 58985238,
-                "status": "SELECTED (0.18)",
+                "status": "COMPLETE (0.18)",
                 "status_color": "indigo",
-                "badge": "最終枠選択中（Ref 58985238: 0.18）",
+                "badge": "本番 0.18 確定（Ref 58985238）",
                 "target_date": "2026-11-27 15:14 JST 投入 → 11-29 確定 (0.18)",
-                "expected_score": "Public 0.18（V9 0.20 とともに最終提出 2 枠に選択中）",
+                "expected_score": "Public 0.18（V39 の土台として実績）",
                 "objective": "Idris V31 の簡潔規律（One check, one repair, then submit）と T=1.0 / top_k=64 探索の 32k 本番環境での検証",
                 "benefits": [
                     "本番 32k 環境で V35（0.12 / 0.15）から明確に回復し、0.18 を達成",
-                    "L4 12問診断でも 2 回連続 33.3%（4/12 PASS）・タイムアウト 0 件と安定",
-                    "V9 Ultimate（Ref 57774882, 0.20）とともに最終提出 2/2 に暫定選択済"
+                    "L4 12問診断でも 2 回連続 33.3%（4/12 PASS）・タイムアウト 0 件と安定"
                 ],
-                "risks": "Public LB（58問）の分散 ±0.03〜0.08 により、Private での同スコア再現は保証されない",
-                "condition": "最終提出選択中（Ref 59182400 V39 の結果次第で入替検討）"
+                "risks": "40 calls / 80 turns・timeout_seconds=120 設定のため、Private 防御力重視で同点 0.18 の V39 へ枠を譲った",
+                "condition": "完了（V39 へ最終枠交代）"
             },
             {
                 "version": "V38 Idris-Edit-Hardened (L4 A/B 完了)",

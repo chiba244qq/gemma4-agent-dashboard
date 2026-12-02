@@ -1,14 +1,7 @@
 {
-  "last_updated_utc": "2026-12-01 15:49:58 UTC",
-  "last_updated_jst": "2026-12-02 00:49:58 JST",
-  "active_job": {
-    "ref": 59182400,
-    "description": "V39 Idris-V31 Eval-240 (T=1.0, top_k=64, Think2048, 240s/8m/28calls/32turns) - Gate PASS",
-    "start_jst": "2026-12-01 09:35:38 JST",
-    "elapsed_hours": 15.2,
-    "progress_pct": 54.4,
-    "est_completion_jst": "2026-12-02 13:35:38 JST"
-  },
+  "last_updated_utc": "2026-12-02 07:21:02 UTC",
+  "last_updated_jst": "2026-12-02 16:21:02 JST",
+  "active_job": null,
   "my_team": {
     "rank": 314,
     "team_name": "Tsuyoshi Chiba",
@@ -291,8 +284,8 @@
       "ref": 59182400,
       "date_utc": "2026-12-01 00:35:38 UTC",
       "date_jst": "2026-12-01 09:35:38 JST",
-      "status": "PENDING",
-      "score": null,
+      "status": "COMPLETE",
+      "score": 0.18,
       "description": "V39 Idris-V31 Eval-240 (T=1.0, top_k=64, Think2048, 240s/8m/28calls/32turns) - Gate PASS",
       "error": ""
     },
@@ -564,8 +557,8 @@
     {
       "id": 760471,
       "title": "11/18/26 Update on Submission Queue",
-      "votes": 12,
-      "comments": 46,
+      "votes": 13,
+      "comments": 54,
       "author": "",
       "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/760471"
     },
@@ -578,20 +571,20 @@
       "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/751104"
     },
     {
-      "id": 747519,
-      "title": "Update on \"Kaggle Error\" Submissions & Queue Delays",
-      "votes": 47,
-      "comments": 159,
-      "author": "",
-      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/747519"
-    },
-    {
       "id": 748287,
       "title": "New Gemma 4 Models Available: 12B, E4B, and E2B",
       "votes": 43,
       "comments": 41,
       "author": "",
       "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/748287"
+    },
+    {
+      "id": 747519,
+      "title": "Update on \"Kaggle Error\" Submissions & Queue Delays",
+      "votes": 47,
+      "comments": 159,
+      "author": "",
+      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/747519"
     },
     {
       "id": 743007,
@@ -620,58 +613,50 @@
     {
       "id": 763777,
       "title": "The public benchmark",
-      "votes": 4,
-      "comments": 2,
+      "votes": 6,
+      "comments": 5,
       "author": "",
       "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/763777"
     },
     {
-      "id": 763698,
-      "title": "Rollout Generations",
-      "votes": 0,
-      "comments": 0,
-      "author": "",
-      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/763698"
-    },
-    {
       "id": 763234,
       "title": "Huge thank you to the organizers :) ",
-      "votes": 3,
+      "votes": 6,
       "comments": 6,
       "author": "",
       "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/763234"
     },
     {
+      "id": 762793,
+      "title": " Request to extend the final deadline (scoring delays + open harness issues)",
+      "votes": 17,
+      "comments": 7,
+      "author": "",
+      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/762793"
+    },
+    {
       "id": 763529,
       "title": "Final submission selection when scoring finishes after the deadline",
-      "votes": 5,
+      "votes": 7,
       "comments": 1,
       "author": "",
       "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/763529"
     },
     {
-      "id": 761004,
-      "title": "Byte-identical resubmission scored 0.00 (COMPLETE, no error)",
-      "votes": 5,
-      "comments": 18,
+      "id": 760014,
+      "title": "Withdrawing, and sharing everything we measured: 1,800+ trials of a 4B quantized SWE agent (best custom 15/114 vs zero-think baseline 16/114)",
+      "votes": 33,
+      "comments": 22,
       "author": "",
-      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/761004"
+      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/760014"
     },
     {
-      "id": 763379,
-      "title": "SequentialAgent / ParallelAgent support and final selection of pending E4B submissions",
-      "votes": 0,
-      "comments": 1,
+      "id": 762916,
+      "title": "Submission still running at the deadline: will it be scored, and will I be able to select it for submission ?",
+      "votes": 3,
+      "comments": 7,
       "author": "",
-      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/763379"
-    },
-    {
-      "id": 762765,
-      "title": "Why the Gemma 4 Developer Agent leaderboard clusters at or below 0.24: the role of harness defects",
-      "votes": 2,
-      "comments": 1,
-      "author": "",
-      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/762765"
+      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/762916"
     },
     {
       "id": 762302,
@@ -680,25 +665,33 @@
       "comments": 10,
       "author": "",
       "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/762302"
+    },
+    {
+      "id": 762442,
+      "title": "Why has nobody broken 0.24 yet?",
+      "votes": 9,
+      "comments": 5,
+      "author": "",
+      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/762442"
     }
   ],
   "pipeline": [
     {
       "version": "V39 Idris-V31 Eval-240 (T=1.0, top_k=64)",
       "ref": 59182400,
-      "status": "RUNNING (PENDING)",
+      "status": "SELECTED (0.18)",
       "status_color": "emerald",
-      "badge": "本番採点中（Ref 59182400）",
-      "target_date": "2026-12-01 09:35 JST 投入（評価完了待ち）",
-      "expected_score": "0.20 壁突破狙い（L4 4問 50.0% / Patch Rate 100.0%）",
+      "badge": "最終枠選択中（Ref 59182400: 0.18）",
+      "target_date": "2026-12-01 09:35 JST 投入 → 12-02 確定 (0.18)",
+      "expected_score": "Public 0.18（V9 0.20 とともに最終提出 2/2 に選択済）",
       "objective": "本番 0.18 実績の V37_T10_TopK64 をベースに、eval_config.yaml のみ timeout_seconds: 240, max_tool_calls: 28, max_turns: 32 へ最適化",
       "benefits": [
+        "V37_T10 (0.18) / V37_T02 (0.17) に続き 3 連続 0.17〜0.18 帯で 0.18 を再現",
         "Phase 2 採点テストのタイムアウト防止（timeout_seconds=240）と 12h 全体枠超過の抑止（28 calls / 32 turns）を両立",
-        "Colab L4 4問（colab_v39_eval240_verify.ipynb）で True Pass Rate 50.0%（2/4）、Patch Rate 100.0%、20.59s/step を記録",
-        "Gate 1 & Gate 2 PASS 確認済"
+        "V9 Ultimate（Ref 57774882, 0.20）とともに最終提出 2/2 に選択済"
       ],
-      "risks": "4問の小サンプルかつ L4 上の事前確認であり、締切（12/3 08:59 JST）までにキュー完了するかの時間勝負",
-      "condition": "現在 Kaggle 評価キューで採点進行中（暫定最終枠は V9 0.20 + V37_T10 0.18 を選択済）"
+      "risks": "Private テストでも ±0.03〜0.08 のサンプリング分散自体は残る",
+      "condition": "最終提出 2 枠に確定（V9 0.20 + V39 0.18）"
     },
     {
       "version": "V37 Idris-V31 (T=0.2)",
@@ -719,19 +712,18 @@
     {
       "version": "V37 Idris-V31 (T=1.0, top_k=64)",
       "ref": 58985238,
-      "status": "SELECTED (0.18)",
+      "status": "COMPLETE (0.18)",
       "status_color": "indigo",
-      "badge": "最終枠選択中（Ref 58985238: 0.18）",
+      "badge": "本番 0.18 確定（Ref 58985238）",
       "target_date": "2026-11-27 15:14 JST 投入 → 11-29 確定 (0.18)",
-      "expected_score": "Public 0.18（V9 0.20 とともに最終提出 2 枠に選択中）",
+      "expected_score": "Public 0.18（V39 の土台として実績）",
       "objective": "Idris V31 の簡潔規律（One check, one repair, then submit）と T=1.0 / top_k=64 探索の 32k 本番環境での検証",
       "benefits": [
         "本番 32k 環境で V35（0.12 / 0.15）から明確に回復し、0.18 を達成",
-        "L4 12問診断でも 2 回連続 33.3%（4/12 PASS）・タイムアウト 0 件と安定",
-        "V9 Ultimate（Ref 57774882, 0.20）とともに最終提出 2/2 に暫定選択済"
+        "L4 12問診断でも 2 回連続 33.3%（4/12 PASS）・タイムアウト 0 件と安定"
       ],
-      "risks": "Public LB（58問）の分散 ±0.03〜0.08 により、Private での同スコア再現は保証されない",
-      "condition": "最終提出選択中（Ref 59182400 V39 の結果次第で入替検討）"
+      "risks": "40 calls / 80 turns・timeout_seconds=120 設定のため、Private 防御力重視で同点 0.18 の V39 へ枠を譲った",
+      "condition": "完了（V39 へ最終枠交代）"
     },
     {
       "version": "V38 Idris-Edit-Hardened (L4 A/B 完了)",
