@@ -1,6 +1,6 @@
 {
-  "last_updated_utc": "2026-12-02 13:31:56 UTC",
-  "last_updated_jst": "2026-12-02 22:31:56 JST",
+  "last_updated_utc": "2026-12-03 16:16:35 UTC",
+  "last_updated_jst": "2026-12-04 01:16:35 JST",
   "active_job": null,
   "my_team": {
     "rank": 314,
@@ -464,112 +464,96 @@
   "leaderboard_sample": [
     {
       "rank": 1,
-      "team_name": "Yike Xu",
-      "score": 0.24,
+      "team_name": "Yurnero",
+      "score": 0.34,
       "is_my_team": false
     },
     {
       "rank": 2,
-      "team_name": "MUHAMMED IDRIS BIN YACOOB",
-      "score": 0.24,
+      "team_name": "zegggg",
+      "score": 0.22,
       "is_my_team": false
     },
     {
       "rank": 3,
-      "team_name": "SAVE",
-      "score": 0.24,
+      "team_name": "Frank G.",
+      "score": 0.22,
       "is_my_team": false
     },
     {
       "rank": 4,
-      "team_name": "chizhu",
-      "score": 0.24,
+      "team_name": "SkyeWalk",
+      "score": 0.22,
       "is_my_team": false
     },
     {
       "rank": 5,
-      "team_name": "pluris",
-      "score": 0.24,
+      "team_name": "Neo Juan",
+      "score": 0.2,
       "is_my_team": false
     },
     {
       "rank": 6,
-      "team_name": "Alberth Moreira",
-      "score": 0.24,
+      "team_name": "arthas’s gemmatogen",
+      "score": 0.2,
       "is_my_team": false
     },
     {
       "rank": 7,
-      "team_name": "tammam alasha",
-      "score": 0.24,
+      "team_name": "Duong Tran",
+      "score": 0.2,
       "is_my_team": false
     },
     {
       "rank": 8,
-      "team_name": "Pınar Aksoy",
-      "score": 0.24,
+      "team_name": "pranavpoduval",
+      "score": 0.2,
       "is_my_team": false
     },
     {
       "rank": 9,
-      "team_name": "Takumu Hata",
-      "score": 0.24,
+      "team_name": "Tensor-NX",
+      "score": 0.2,
       "is_my_team": false
     },
     {
       "rank": 10,
-      "team_name": "Serhii Mosiiash",
-      "score": 0.24,
+      "team_name": "EkremKutukculer",
+      "score": 0.2,
       "is_my_team": false
     },
     {
       "rank": 11,
-      "team_name": "LuisSpecian",
-      "score": 0.24,
+      "team_name": "Shehab Anwer",
+      "score": 0.2,
       "is_my_team": false
     },
     {
       "rank": 12,
-      "team_name": "Radek",
-      "score": 0.24,
+      "team_name": "doozyguy",
+      "score": 0.2,
       "is_my_team": false
     },
     {
       "rank": 13,
-      "team_name": "Sophia0817",
-      "score": 0.24,
+      "team_name": "Korokke3",
+      "score": 0.2,
       "is_my_team": false
     },
     {
       "rank": 14,
-      "team_name": "bgunshui",
-      "score": 0.24,
+      "team_name": "SibamSamanta07",
+      "score": 0.2,
       "is_my_team": false
     },
     {
       "rank": 15,
-      "team_name": "Halley",
-      "score": 0.24,
+      "team_name": "Carloscp",
+      "score": 0.2,
       "is_my_team": false
     }
   ],
   "discussions": [
-    {
-      "id": 760471,
-      "title": "11/18/26 Update on Submission Queue",
-      "votes": 13,
-      "comments": 54,
-      "author": "",
-      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/760471"
-    },
-    {
-      "id": 751104,
-      "title": "🌟Bonus Prize: Small Model Development ($10,000)",
-      "votes": 43,
-      "comments": 8,
-      "author": "",
-      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/751104"
-    },
     {
       "id": 747519,
       "title": "Update on \"Kaggle Error\" Submissions & Queue Delays",
@@ -579,12 +563,28 @@
       "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/747519"
     },
     {
+      "id": 751104,
+      "title": "🌟Bonus Prize: Small Model Development ($10,000)",
+      "votes": 44,
+      "comments": 9,
+      "author": "",
+      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/751104"
+    },
+    {
       "id": 748287,
       "title": "New Gemma 4 Models Available: 12B, E4B, and E2B",
       "votes": 43,
       "comments": 41,
       "author": "",
       "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/748287"
+    },
+    {
+      "id": 760471,
+      "title": "11/18/26 Update on Submission Queue",
+      "votes": 12,
+      "comments": 59,
+      "author": "",
+      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/760471"
     },
     {
       "id": 743007,
@@ -611,52 +611,36 @@
       "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/742815"
     },
     {
-      "id": 756051,
-      "title": "Tool-call serialization issue: edit_file repeatedly emitted without old_string",
-      "votes": 1,
-      "comments": 1,
+      "id": 764384,
+      "title": "[1st place solution] On the Robustness and Integrity of SWE Benchmarks",
+      "votes": 152,
+      "comments": 71,
       "author": "",
-      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/756051"
+      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/writeups/by-yurnero-alehandreus-conor"
     },
     {
-      "id": 764099,
-      "title": "Thank you for a great competition! (and a quick question on the 24h+ scoring queue)",
-      "votes": 7,
-      "comments": 1,
+      "id": 746250,
+      "title": "Gemma 4 agent experiments: sampling, thinking, time limits, and tool ablations",
+      "votes": 53,
+      "comments": 11,
       "author": "",
-      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/764099"
+      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/746250"
     },
     {
-      "id": 762916,
-      "title": "Submission still running at the deadline: will it be scored, and will I be able to select it for submission ?",
-      "votes": 4,
-      "comments": 8,
+      "id": 742807,
+      "title": "Clarification on distillation from external LLMs",
+      "votes": 50,
+      "comments": 14,
       "author": "",
-      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/762916"
+      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/742807"
     },
     {
-      "id": 763529,
-      "title": "Final submission selection when scoring finishes after the deadline",
-      "votes": 11,
-      "comments": 2,
+      "id": 747168,
+      "title": "Stronger models barely beat Gemma 4 31B in this harness — teacher comparison on 124 public tasks",
+      "votes": 41,
+      "comments": 4,
       "author": "",
-      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/763529"
-    },
-    {
-      "id": 761004,
-      "title": "Byte-identical resubmission scored 0.00 (COMPLETE, no error)",
-      "votes": 5,
-      "comments": 19,
-      "author": "",
-      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/761004"
-    },
-    {
-      "id": 763777,
-      "title": "The public benchmark",
-      "votes": 6,
-      "comments": 5,
-      "author": "",
-      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/763777"
+      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/747168"
     },
     {
       "id": 760014,
@@ -667,12 +651,28 @@
       "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/760014"
     },
     {
-      "id": 763946,
-      "title": "Is it actually possible to achieve 0.25???",
-      "votes": 0,
-      "comments": 1,
+      "id": 747915,
+      "title": "Suggestion: Temporarily Pause Gemma 4 for 24 Days to Address the L4x4 Shortage",
+      "votes": 30,
+      "comments": 3,
       "author": "",
-      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/763946"
+      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/747915"
+    },
+    {
+      "id": 760126,
+      "title": "What happened to 0.29 score?",
+      "votes": 26,
+      "comments": 21,
+      "author": "",
+      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/760126"
+    },
+    {
+      "id": 743506,
+      "title": "The public leaderboard has exactly 58 tasks",
+      "votes": 24,
+      "comments": 0,
+      "author": "",
+      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/743506"
     }
   ],
   "pipeline": [
