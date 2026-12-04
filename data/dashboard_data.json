@@ -1,6 +1,6 @@
 {
-  "last_updated_utc": "2026-12-03 16:16:35 UTC",
-  "last_updated_jst": "2026-12-04 01:16:35 JST",
+  "last_updated_utc": "2026-12-04 09:05:33 UTC",
+  "last_updated_jst": "2026-12-04 18:05:33 JST",
   "active_job": null,
   "my_team": {
     "rank": 314,
@@ -559,7 +559,7 @@
       "title": "Update on \"Kaggle Error\" Submissions & Queue Delays",
       "votes": 47,
       "comments": 159,
-      "author": "",
+      "author": "herbison",
       "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/747519"
     },
     {
@@ -567,23 +567,23 @@
       "title": "🌟Bonus Prize: Small Model Development ($10,000)",
       "votes": 44,
       "comments": 9,
-      "author": "",
+      "author": "elanlearns",
       "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/751104"
     },
     {
       "id": 748287,
       "title": "New Gemma 4 Models Available: 12B, E4B, and E2B",
-      "votes": 43,
+      "votes": 44,
       "comments": 41,
-      "author": "",
+      "author": "ryanholbrook",
       "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/748287"
     },
     {
       "id": 760471,
       "title": "11/18/26 Update on Submission Queue",
       "votes": 12,
-      "comments": 59,
-      "author": "",
+      "comments": 60,
+      "author": "ashleyoldacre",
       "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/760471"
     },
     {
@@ -591,31 +591,31 @@
       "title": "Welcome to the Gemma 4 Developer Agent Competition",
       "votes": 12,
       "comments": 12,
-      "author": "",
+      "author": "elanlearns",
       "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/743007"
-    },
-    {
-      "id": 745998,
-      "title": "Note on Code Graphs for Async Functions",
-      "votes": 8,
-      "comments": 0,
-      "author": "",
-      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/745998"
     },
     {
       "id": 742815,
       "title": "How to get started + Competition's Official Discord",
       "votes": 8,
       "comments": 2,
-      "author": "",
+      "author": "ashleyoldacre",
       "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/742815"
+    },
+    {
+      "id": 745998,
+      "title": "Note on Code Graphs for Async Functions",
+      "votes": 7,
+      "comments": 0,
+      "author": "elanlearns",
+      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/745998"
     },
     {
       "id": 764384,
       "title": "[1st place solution] On the Robustness and Integrity of SWE Benchmarks",
-      "votes": 152,
-      "comments": 71,
-      "author": "",
+      "votes": 161,
+      "comments": 77,
+      "author": "samson8",
       "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/writeups/by-yurnero-alehandreus-conor"
     },
     {
@@ -623,7 +623,7 @@
       "title": "Gemma 4 agent experiments: sampling, thinking, time limits, and tool ablations",
       "votes": 53,
       "comments": 11,
-      "author": "",
+      "author": "ayuraj",
       "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/746250"
     },
     {
@@ -631,7 +631,7 @@
       "title": "Clarification on distillation from external LLMs",
       "votes": 50,
       "comments": 14,
-      "author": "",
+      "author": "cnumber",
       "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/742807"
     },
     {
@@ -639,7 +639,7 @@
       "title": "Stronger models barely beat Gemma 4 31B in this harness — teacher comparison on 124 public tasks",
       "votes": 41,
       "comments": 4,
-      "author": "",
+      "author": "ruijiezhu9527",
       "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/747168"
     },
     {
@@ -647,7 +647,7 @@
       "title": "Withdrawing, and sharing everything we measured: 1,800+ trials of a 4B quantized SWE agent (best custom 15/114 vs zero-think baseline 16/114)",
       "votes": 33,
       "comments": 22,
-      "author": "",
+      "author": "japanopendatalab",
       "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/760014"
     },
     {
@@ -655,7 +655,7 @@
       "title": "Suggestion: Temporarily Pause Gemma 4 for 24 Days to Address the L4x4 Shortage",
       "votes": 30,
       "comments": 3,
-      "author": "",
+      "author": "tonylica",
       "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/747915"
     },
     {
@@ -663,7 +663,7 @@
       "title": "What happened to 0.29 score?",
       "votes": 26,
       "comments": 21,
-      "author": "",
+      "author": "snnclsr",
       "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/760126"
     },
     {
@@ -671,7 +671,7 @@
       "title": "The public leaderboard has exactly 58 tasks",
       "votes": 24,
       "comments": 0,
-      "author": "",
+      "author": "yeoyunsianggeremie",
       "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/743506"
     }
   ],
