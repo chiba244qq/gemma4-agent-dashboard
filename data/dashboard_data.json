@@ -1,6 +1,6 @@
 {
-  "last_updated_utc": "2026-12-05 10:08:39 UTC",
-  "last_updated_jst": "2026-12-05 19:08:39 JST",
+  "last_updated_utc": "2026-12-05 19:03:34 UTC",
+  "last_updated_jst": "2026-12-06 04:03:34 JST",
   "active_job": null,
   "my_team": {
     "rank": 314,
@@ -611,6 +611,14 @@
       "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/742815"
     },
     {
+      "id": 765174,
+      "title": "My E4B Agent Scored 0.12 Private. The Winning Score Is 0.08620. So Why Didn't I Win? — Engineering Competition or Lottery?",
+      "votes": 1,
+      "comments": 3,
+      "author": "bahadirkusat",
+      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/765174"
+    },
+    {
       "id": 765153,
       "title": "[12th / Tied Top Score 0.0862, Small Model Track] Clean Gemma 4 E4B: 5-Tool Single Agent + Conservative Copy-Edit LoRA",
       "votes": 1,
@@ -665,14 +673,6 @@
       "comments": 0,
       "author": "aridiosilva2",
       "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/764993"
-    },
-    {
-      "id": 764992,
-      "title": " Small Gemma 4 models as SWE agents: E2B and E4B through the rules, benchmarks, literature and my own traces",
-      "votes": -1,
-      "comments": 0,
-      "author": "aridiosilva2",
-      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/764992"
     }
   ],
   "pipeline": [
