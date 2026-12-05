@@ -1,6 +1,6 @@
 {
-  "last_updated_utc": "2026-12-05 01:30:48 UTC",
-  "last_updated_jst": "2026-12-05 10:30:48 JST",
+  "last_updated_utc": "2026-12-05 10:08:39 UTC",
+  "last_updated_jst": "2026-12-05 19:08:39 JST",
   "active_job": null,
   "my_team": {
     "rank": 314,
@@ -611,9 +611,33 @@
       "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/742815"
     },
     {
+      "id": 765153,
+      "title": "[12th / Tied Top Score 0.0862, Small Model Track] Clean Gemma 4 E4B: 5-Tool Single Agent + Conservative Copy-Edit LoRA",
+      "votes": 1,
+      "comments": 0,
+      "author": "yosuke4061",
+      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/765153"
+    },
+    {
+      "id": 765118,
+      "title": "Same code, nine submissions: what our data says about public vs private (charts and short animations)",
+      "votes": 0,
+      "comments": 0,
+      "author": "yukuo14",
+      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/765118"
+    },
+    {
+      "id": 765101,
+      "title": "Learning Gemma, Improving Gemma",
+      "votes": 0,
+      "comments": 0,
+      "author": "tongyuexiao",
+      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/writeups/learning-gemma-improving-gemma"
+    },
+    {
       "id": 765079,
       "title": "The leaderboard was mostly luck: 23 repeated draws of identical agents, and what they say about measuring agents",
-      "votes": 0,
+      "votes": 1,
       "comments": 0,
       "author": "papajams",
       "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/765079"
@@ -629,15 +653,15 @@
     {
       "id": 765031,
       "title": "The $18k and $10k prizes went to teams ranked 2,781st and 4,381st on the public board",
-      "votes": 3,
-      "comments": 0,
+      "votes": 4,
+      "comments": 1,
       "author": "rishadsy",
       "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/765031"
     },
     {
       "id": 764993,
       "title": "What stood between every team and a working agent: A field catalog of platform, harness and environment obstacles",
-      "votes": 0,
+      "votes": -1,
       "comments": 0,
       "author": "aridiosilva2",
       "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/764993"
@@ -645,34 +669,10 @@
     {
       "id": 764992,
       "title": " Small Gemma 4 models as SWE agents: E2B and E4B through the rules, benchmarks, literature and my own traces",
-      "votes": 0,
+      "votes": -1,
       "comments": 0,
       "author": "aridiosilva2",
       "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/764992"
-    },
-    {
-      "id": 764991,
-      "title": "Luck or skill? Run-to-run variance of Gemma 4 agents, and local evaluation in the official Docker sandbox",
-      "votes": 0,
-      "comments": 0,
-      "author": "aridiosilva2",
-      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/764991"
-    },
-    {
-      "id": 764986,
-      "title": "The parameters that matter: What agent swarms measured for Gemma 4 31B in the official harness",
-      "votes": 0,
-      "comments": 0,
-      "author": "aridiosilva2",
-      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/764986"
-    },
-    {
-      "id": 764984,
-      "title": "Why Gemma 4 fails software-engineering tasks: A root-cause study from my Kaggle traces",
-      "votes": 0,
-      "comments": 0,
-      "author": "aridiosilva2",
-      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/764984"
     }
   ],
   "pipeline": [
