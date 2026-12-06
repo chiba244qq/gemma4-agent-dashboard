@@ -1,6 +1,6 @@
 {
-  "last_updated_utc": "2026-12-05 19:03:34 UTC",
-  "last_updated_jst": "2026-12-06 04:03:34 JST",
+  "last_updated_utc": "2026-12-06 01:27:26 UTC",
+  "last_updated_jst": "2026-12-06 10:27:26 JST",
   "active_job": null,
   "my_team": {
     "rank": 314,
@@ -611,6 +611,14 @@
       "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/742815"
     },
     {
+      "id": 765315,
+      "title": "Gemma 4 31B LoRA RL",
+      "votes": 5,
+      "comments": 0,
+      "author": "sorokin",
+      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/writeups/gemma-4-31b-lora-rl"
+    },
+    {
       "id": 765174,
       "title": "My E4B Agent Scored 0.12 Private. The Winning Score Is 0.08620. So Why Didn't I Win? — Engineering Competition or Lottery?",
       "votes": 1,
@@ -665,14 +673,6 @@
       "comments": 1,
       "author": "rishadsy",
       "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/765031"
-    },
-    {
-      "id": 764993,
-      "title": "What stood between every team and a working agent: A field catalog of platform, harness and environment obstacles",
-      "votes": -1,
-      "comments": 0,
-      "author": "aridiosilva2",
-      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/764993"
     }
   ],
   "pipeline": [
