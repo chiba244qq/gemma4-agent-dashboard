@@ -1,6 +1,6 @@
 {
-  "last_updated_utc": "2026-12-06 18:30:16 UTC",
-  "last_updated_jst": "2026-12-07 03:30:16 JST",
+  "last_updated_utc": "2026-12-07 00:55:07 UTC",
+  "last_updated_jst": "2026-12-07 09:55:07 JST",
   "active_job": null,
   "my_team": {
     "rank": 314,
@@ -494,7 +494,7 @@
     },
     {
       "rank": 6,
-      "team_name": "arthas’s gemmatogen",
+      "team_name": "[misis x msu x hse] gemmatogen",
       "score": 0.2,
       "is_my_team": false
     },
@@ -557,7 +557,7 @@
     {
       "id": 760471,
       "title": "11/18/26 Update on Submission Queue",
-      "votes": 12,
+      "votes": 11,
       "comments": 60,
       "author": "ashleyoldacre",
       "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/760471"
@@ -565,7 +565,7 @@
     {
       "id": 751104,
       "title": "🌟Bonus Prize: Small Model Development ($10,000)",
-      "votes": 44,
+      "votes": 43,
       "comments": 9,
       "author": "elanlearns",
       "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/751104"
@@ -581,7 +581,7 @@
     {
       "id": 748287,
       "title": "New Gemma 4 Models Available: 12B, E4B, and E2B",
-      "votes": 44,
+      "votes": 43,
       "comments": 41,
       "author": "ryanholbrook",
       "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/748287"
@@ -611,10 +611,26 @@
       "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/742815"
     },
     {
+      "id": 765538,
+      "title": "A Budget-Aware Gemma 4 Agent for Autonomous Software Engineering",
+      "votes": 1,
+      "comments": 0,
+      "author": "sourabghosh",
+      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/writeups/a-budget-aware-gemma-4-agent-for-autonomous-softwa"
+    },
+    {
+      "id": 765536,
+      "title": "Bronze Medal — Sharing My Approach to the Gemma 4 Developer Agent Competition 🥉",
+      "votes": 1,
+      "comments": 0,
+      "author": "sourabghosh",
+      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/765536"
+    },
+    {
       "id": 764384,
       "title": "[1st place solution] On the Robustness and Integrity of SWE Benchmarks",
       "votes": 182,
-      "comments": 84,
+      "comments": 85,
       "author": "samson8",
       "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/writeups/by-yurnero-alehandreus-conor"
     },
@@ -629,7 +645,7 @@
     {
       "id": 765409,
       "title": "13th place: unmodified public baseline + 11 ablations that didn't help",
-      "votes": 2,
+      "votes": 1,
       "comments": 1,
       "author": "korokke3",
       "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/writeups/13th-place-unmodified-public-baseline-11-ablati"
@@ -657,22 +673,6 @@
       "comments": 0,
       "author": "b14ckc4tmr",
       "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/writeups/reaching-0-17-private-from-0-13-with-single-retest"
-    },
-    {
-      "id": 765389,
-      "title": "Why My Edits to a Public Gemma 4 Agent Prompt Scored Lower",
-      "votes": 0,
-      "comments": 0,
-      "author": "capthwi",
-      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/writeups/budget-aware-single-agent-prompt-only"
-    },
-    {
-      "id": 765381,
-      "title": "Competition Results for the Paper Track",
-      "votes": 0,
-      "comments": 0,
-      "author": "hrudaynara",
-      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/765381"
     }
   ],
   "pipeline": [
