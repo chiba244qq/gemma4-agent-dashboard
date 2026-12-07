@@ -1,6 +1,6 @@
 {
-  "last_updated_utc": "2026-12-07 00:55:07 UTC",
-  "last_updated_jst": "2026-12-07 09:55:07 JST",
+  "last_updated_utc": "2026-12-07 09:24:58 UTC",
+  "last_updated_jst": "2026-12-07 18:24:58 JST",
   "active_job": null,
   "my_team": {
     "rank": 314,
@@ -611,6 +611,38 @@
       "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/742815"
     },
     {
+      "id": 764490,
+      "title": "Hosts, please rule on 1st place faking test passes instead of fixing bugs",
+      "votes": 12,
+      "comments": 2,
+      "author": "mikhailyurasov",
+      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/764490"
+    },
+    {
+      "id": 765616,
+      "title": "When Should a Coding Agent Stop Exploring and Start Editing?",
+      "votes": 0,
+      "comments": 0,
+      "author": "narenthirabalaji",
+      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/765616"
+    },
+    {
+      "id": 765599,
+      "title": "527th place (bronze): the budget moved the score, the prompt didn't",
+      "votes": 0,
+      "comments": 0,
+      "author": "jessersant",
+      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/writeups/527th-place-bronze-the-budget-moved-the-score"
+    },
+    {
+      "id": 765586,
+      "title": "Why am I not showing up on the leaderboard?",
+      "votes": 0,
+      "comments": 0,
+      "author": "robert0921",
+      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/765586"
+    },
+    {
       "id": 765538,
       "title": "A Budget-Aware Gemma 4 Agent for Autonomous Software Engineering",
       "votes": 1,
@@ -621,7 +653,7 @@
     {
       "id": 765536,
       "title": "Bronze Medal — Sharing My Approach to the Gemma 4 Developer Agent Competition 🥉",
-      "votes": 1,
+      "votes": 2,
       "comments": 0,
       "author": "sourabghosh",
       "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/765536"
@@ -629,7 +661,7 @@
     {
       "id": 764384,
       "title": "[1st place solution] On the Robustness and Integrity of SWE Benchmarks",
-      "votes": 182,
+      "votes": 183,
       "comments": 85,
       "author": "samson8",
       "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/writeups/by-yurnero-alehandreus-conor"
@@ -641,38 +673,6 @@
       "comments": 0,
       "author": "aridiosilva2",
       "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/765493"
-    },
-    {
-      "id": 765409,
-      "title": "13th place: unmodified public baseline + 11 ablations that didn't help",
-      "votes": 1,
-      "comments": 1,
-      "author": "korokke3",
-      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/writeups/13th-place-unmodified-public-baseline-11-ablati"
-    },
-    {
-      "id": 765447,
-      "title": "Gemma 4 Developer Agent: a budget-aware SWE agent built with prompt and config ",
-      "votes": 0,
-      "comments": 0,
-      "author": "tamiltechno",
-      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/writeups/gemma-4-developer-agent-a-budget-aware-swe-agent"
-    },
-    {
-      "id": 764835,
-      "title": "Never trust the public leaderboard",
-      "votes": 2,
-      "comments": 3,
-      "author": "zivanwan",
-      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/764835"
-    },
-    {
-      "id": 765392,
-      "title": "Reaching 0.17 private from 0.13 with single-retest and a 28-call, 7-min budget",
-      "votes": 0,
-      "comments": 0,
-      "author": "b14ckc4tmr",
-      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/writeups/reaching-0-17-private-from-0-13-with-single-retest"
     }
   ],
   "pipeline": [
