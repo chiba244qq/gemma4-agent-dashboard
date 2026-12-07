@@ -1,6 +1,6 @@
 {
-  "last_updated_utc": "2026-12-07 09:24:58 UTC",
-  "last_updated_jst": "2026-12-07 18:24:58 JST",
+  "last_updated_utc": "2026-12-07 23:33:11 UTC",
+  "last_updated_jst": "2026-12-08 08:33:11 JST",
   "active_job": null,
   "my_team": {
     "rank": 314,
@@ -611,6 +611,14 @@
       "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/742815"
     },
     {
+      "id": 764384,
+      "title": "[1st place solution] On the Robustness and Integrity of SWE Benchmarks",
+      "votes": 185,
+      "comments": 89,
+      "author": "samson8",
+      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/writeups/by-yurnero-alehandreus-conor"
+    },
+    {
       "id": 764490,
       "title": "Hosts, please rule on 1st place faking test passes instead of fixing bugs",
       "votes": 12,
@@ -657,14 +665,6 @@
       "comments": 0,
       "author": "sourabghosh",
       "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/765536"
-    },
-    {
-      "id": 764384,
-      "title": "[1st place solution] On the Robustness and Integrity of SWE Benchmarks",
-      "votes": 183,
-      "comments": 85,
-      "author": "samson8",
-      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/writeups/by-yurnero-alehandreus-conor"
     },
     {
       "id": 765493,
