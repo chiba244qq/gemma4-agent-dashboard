@@ -1,6 +1,6 @@
 {
-  "last_updated_utc": "2026-12-08 09:43:55 UTC",
-  "last_updated_jst": "2026-12-08 18:43:55 JST",
+  "last_updated_utc": "2026-12-08 21:43:45 UTC",
+  "last_updated_jst": "2026-12-09 06:43:45 JST",
   "active_job": null,
   "my_team": {
     "rank": 314,
@@ -611,9 +611,33 @@
       "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/742815"
     },
     {
+      "id": 766114,
+      "title": "12 submissions and a lot of noise: what I learned tuning a Gemma 4 coding agent",
+      "votes": 0,
+      "comments": 0,
+      "author": "adityachauhanx",
+      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/writeups/12-submissions-and-a-lot-of-noise"
+    },
+    {
+      "id": 766063,
+      "title": "Sharing 1,513 mined Python repair tasks from 34 repositories",
+      "votes": 0,
+      "comments": 0,
+      "author": "adilism",
+      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/766063"
+    },
+    {
+      "id": 766054,
+      "title": "251st Place (Silver) – An Honest Account of What Scored",
+      "votes": 1,
+      "comments": 0,
+      "author": "tanjil360",
+      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/writeups/251st-place-silver-an-honest-account-of-what-s"
+    },
+    {
       "id": 764384,
       "title": "[1st place solution] On the Robustness and Integrity of SWE Benchmarks",
-      "votes": 185,
+      "votes": 186,
       "comments": 89,
       "author": "samson8",
       "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/writeups/by-yurnero-alehandreus-conor"
@@ -649,30 +673,6 @@
       "comments": 0,
       "author": "robert0921",
       "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/765586"
-    },
-    {
-      "id": 765538,
-      "title": "A Budget-Aware Gemma 4 Agent for Autonomous Software Engineering",
-      "votes": 1,
-      "comments": 0,
-      "author": "sourabghosh",
-      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/writeups/a-budget-aware-gemma-4-agent-for-autonomous-softwa"
-    },
-    {
-      "id": 765536,
-      "title": "Bronze Medal — Sharing My Approach to the Gemma 4 Developer Agent Competition 🥉",
-      "votes": 2,
-      "comments": 0,
-      "author": "sourabghosh",
-      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/765536"
-    },
-    {
-      "id": 765493,
-      "title": "Closing Note & Full Index: 7 Technical Reports on the Gemma 4 Competition (Zenodo DOIs)",
-      "votes": 0,
-      "comments": 0,
-      "author": "aridiosilva2",
-      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/765493"
     }
   ],
   "pipeline": [
