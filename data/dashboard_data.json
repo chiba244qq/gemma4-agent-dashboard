@@ -1,6 +1,6 @@
 {
-  "last_updated_utc": "2026-12-09 06:23:44 UTC",
-  "last_updated_jst": "2026-12-09 15:23:44 JST",
+  "last_updated_utc": "2026-12-09 22:00:11 UTC",
+  "last_updated_jst": "2026-12-10 07:00:11 JST",
   "active_job": null,
   "my_team": {
     "rank": 314,
@@ -555,12 +555,12 @@
   ],
   "discussions": [
     {
-      "id": 760471,
-      "title": "11/18/26 Update on Submission Queue",
-      "votes": 11,
-      "comments": 60,
-      "author": "ashleyoldacre",
-      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/760471"
+      "id": 747519,
+      "title": "Update on \"Kaggle Error\" Submissions & Queue Delays",
+      "votes": 47,
+      "comments": 159,
+      "author": "herbison",
+      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/747519"
     },
     {
       "id": 751104,
@@ -569,14 +569,6 @@
       "comments": 9,
       "author": "elanlearns",
       "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/751104"
-    },
-    {
-      "id": 747519,
-      "title": "Update on \"Kaggle Error\" Submissions & Queue Delays",
-      "votes": 47,
-      "comments": 159,
-      "author": "herbison",
-      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/747519"
     },
     {
       "id": 748287,
@@ -595,12 +587,12 @@
       "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/743007"
     },
     {
-      "id": 745998,
-      "title": "Note on Code Graphs for Async Functions",
-      "votes": 7,
-      "comments": 0,
-      "author": "elanlearns",
-      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/745998"
+      "id": 760471,
+      "title": "11/18/26 Update on Submission Queue",
+      "votes": 11,
+      "comments": 60,
+      "author": "ashleyoldacre",
+      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/760471"
     },
     {
       "id": 742815,
@@ -611,68 +603,76 @@
       "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/742815"
     },
     {
-      "id": 766206,
-      "title": "Bronze solution: an untuned Gemma 4 31B agent with a focused repair workflow",
-      "votes": 0,
+      "id": 745998,
+      "title": "Note on Code Graphs for Async Functions",
+      "votes": 7,
       "comments": 0,
-      "author": "xuhorace",
-      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/writeups/bronze-solution-an-untuned-gemma-4-31b-agent-with"
-    },
-    {
-      "id": 766114,
-      "title": "12 submissions and a lot of noise: what I learned tuning a Gemma 4 coding agent",
-      "votes": 0,
-      "comments": 0,
-      "author": "adityachauhanx",
-      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/writeups/12-submissions-and-a-lot-of-noise"
-    },
-    {
-      "id": 766063,
-      "title": "Sharing 1,513 mined Python repair tasks from 34 repositories",
-      "votes": 0,
-      "comments": 0,
-      "author": "adilism",
-      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/766063"
-    },
-    {
-      "id": 766054,
-      "title": "251st Place (Silver) – An Honest Account of What Scored",
-      "votes": 1,
-      "comments": 0,
-      "author": "tanjil360",
-      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/writeups/251st-place-silver-an-honest-account-of-what-s"
+      "author": "elanlearns",
+      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/745998"
     },
     {
       "id": 764384,
       "title": "[1st place solution] On the Robustness and Integrity of SWE Benchmarks",
-      "votes": 188,
+      "votes": 189,
       "comments": 89,
       "author": "samson8",
       "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/writeups/by-yurnero-alehandreus-conor"
     },
     {
-      "id": 764490,
-      "title": "Hosts, please rule on 1st place faking test passes instead of fixing bugs",
-      "votes": 12,
-      "comments": 2,
-      "author": "mikhailyurasov",
-      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/764490"
+      "id": 746250,
+      "title": "Gemma 4 agent experiments: sampling, thinking, time limits, and tool ablations",
+      "votes": 53,
+      "comments": 11,
+      "author": "ayuraj",
+      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/746250"
     },
     {
-      "id": 765616,
-      "title": "When Should a Coding Agent Stop Exploring and Start Editing?",
-      "votes": 0,
-      "comments": 0,
-      "author": "narenthirabalaji",
-      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/765616"
+      "id": 742807,
+      "title": "Clarification on distillation from external LLMs",
+      "votes": 50,
+      "comments": 14,
+      "author": "cnumber",
+      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/742807"
     },
     {
-      "id": 765599,
-      "title": "527th place (bronze): the budget moved the score, the prompt didn't",
-      "votes": 0,
+      "id": 747168,
+      "title": "Stronger models barely beat Gemma 4 31B in this harness — teacher comparison on 124 public tasks",
+      "votes": 41,
+      "comments": 5,
+      "author": "ruijiezhu9527",
+      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/747168"
+    },
+    {
+      "id": 760014,
+      "title": "Withdrawing, and sharing everything we measured: 1,800+ trials of a 4B quantized SWE agent (best custom 15/114 vs zero-think baseline 16/114)",
+      "votes": 33,
+      "comments": 22,
+      "author": "japanopendatalab",
+      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/760014"
+    },
+    {
+      "id": 747915,
+      "title": "Suggestion: Temporarily Pause Gemma 4 for 24 Days to Address the L4x4 Shortage",
+      "votes": 30,
+      "comments": 3,
+      "author": "tonylica",
+      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/747915"
+    },
+    {
+      "id": 760126,
+      "title": "What happened to 0.29 score?",
+      "votes": 26,
+      "comments": 21,
+      "author": "snnclsr",
+      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/760126"
+    },
+    {
+      "id": 743506,
+      "title": "The public leaderboard has exactly 58 tasks",
+      "votes": 24,
       "comments": 0,
-      "author": "jessersant",
-      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/writeups/527th-place-bronze-the-budget-moved-the-score"
+      "author": "yeoyunsianggeremie",
+      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/743506"
     }
   ],
   "pipeline": [
