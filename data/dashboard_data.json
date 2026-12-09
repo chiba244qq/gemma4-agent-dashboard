@@ -1,6 +1,6 @@
 {
-  "last_updated_utc": "2026-12-08 21:43:45 UTC",
-  "last_updated_jst": "2026-12-09 06:43:45 JST",
+  "last_updated_utc": "2026-12-09 06:23:44 UTC",
+  "last_updated_jst": "2026-12-09 15:23:44 JST",
   "active_job": null,
   "my_team": {
     "rank": 314,
@@ -611,6 +611,14 @@
       "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/742815"
     },
     {
+      "id": 766206,
+      "title": "Bronze solution: an untuned Gemma 4 31B agent with a focused repair workflow",
+      "votes": 0,
+      "comments": 0,
+      "author": "xuhorace",
+      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/writeups/bronze-solution-an-untuned-gemma-4-31b-agent-with"
+    },
+    {
       "id": 766114,
       "title": "12 submissions and a lot of noise: what I learned tuning a Gemma 4 coding agent",
       "votes": 0,
@@ -637,7 +645,7 @@
     {
       "id": 764384,
       "title": "[1st place solution] On the Robustness and Integrity of SWE Benchmarks",
-      "votes": 186,
+      "votes": 188,
       "comments": 89,
       "author": "samson8",
       "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/writeups/by-yurnero-alehandreus-conor"
@@ -665,14 +673,6 @@
       "comments": 0,
       "author": "jessersant",
       "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/writeups/527th-place-bronze-the-budget-moved-the-score"
-    },
-    {
-      "id": 765586,
-      "title": "Why am I not showing up on the leaderboard?",
-      "votes": 0,
-      "comments": 0,
-      "author": "robert0921",
-      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/765586"
     }
   ],
   "pipeline": [
