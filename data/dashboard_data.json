@@ -1,6 +1,6 @@
 {
-  "last_updated_utc": "2026-12-10 10:18:40 UTC",
-  "last_updated_jst": "2026-12-10 19:18:40 JST",
+  "last_updated_utc": "2026-12-11 04:07:15 UTC",
+  "last_updated_jst": "2026-12-11 13:07:15 JST",
   "active_job": null,
   "my_team": {
     "rank": 314,
@@ -464,7 +464,7 @@
   "leaderboard_sample": [
     {
       "rank": 1,
-      "team_name": "Yurnero",
+      "team_name": "yurnero x alehandreus x conor",
       "score": 0.34,
       "is_my_team": false
     },
@@ -611,6 +611,22 @@
       "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/742815"
     },
     {
+      "id": 764384,
+      "title": "[1st place solution] On the Robustness and Integrity of SWE Benchmarks",
+      "votes": 190,
+      "comments": 91,
+      "author": "samson8",
+      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/writeups/by-yurnero-alehandreus-conor"
+    },
+    {
+      "id": 766686,
+      "title": "Improving Gemma 4 31B with SFT and GRPO under Budget Constraints",
+      "votes": 4,
+      "comments": 0,
+      "author": "conjuring92",
+      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/writeups/improving-gemma-4-31b-with-sft-and-grpo-under-budg"
+    },
+    {
       "id": 766595,
       "title": "What I learned from 34 experiments: the tasks, one training signal, and what I didn't finish",
       "votes": 0,
@@ -657,22 +673,6 @@
       "comments": 0,
       "author": "tanjil360",
       "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/writeups/251st-place-silver-an-honest-account-of-what-s"
-    },
-    {
-      "id": 764384,
-      "title": "[1st place solution] On the Robustness and Integrity of SWE Benchmarks",
-      "votes": 189,
-      "comments": 89,
-      "author": "samson8",
-      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/writeups/by-yurnero-alehandreus-conor"
-    },
-    {
-      "id": 764490,
-      "title": "Hosts, please rule on 1st place faking test passes instead of fixing bugs",
-      "votes": 12,
-      "comments": 2,
-      "author": "mikhailyurasov",
-      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/764490"
     }
   ],
   "pipeline": [
