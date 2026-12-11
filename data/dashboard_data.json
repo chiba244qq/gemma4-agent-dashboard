@@ -1,6 +1,6 @@
 {
-  "last_updated_utc": "2026-12-11 04:07:15 UTC",
-  "last_updated_jst": "2026-12-11 13:07:15 JST",
+  "last_updated_utc": "2026-12-11 21:41:47 UTC",
+  "last_updated_jst": "2026-12-12 06:41:47 JST",
   "active_job": null,
   "my_team": {
     "rank": 314,
@@ -611,9 +611,25 @@
       "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/742815"
     },
     {
+      "id": 767003,
+      "title": "FAILURE MODE &  FIX: Gemma-4-31B TOKEN CONFLICT with the parser SILWN calll silently en route to vLLM server!",
+      "votes": 0,
+      "comments": 0,
+      "author": "habanwer",
+      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/767003"
+    },
+    {
+      "id": 766914,
+      "title": "331st Place (Silver): Offline Evals, Context Tuning & Why I Dropped LoRA",
+      "votes": 0,
+      "comments": 0,
+      "author": "moonstone34",
+      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/writeups/331st-place-silver-offline-evals-context-tunin"
+    },
+    {
       "id": 764384,
       "title": "[1st place solution] On the Robustness and Integrity of SWE Benchmarks",
-      "votes": 190,
+      "votes": 191,
       "comments": 91,
       "author": "samson8",
       "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/writeups/by-yurnero-alehandreus-conor"
@@ -621,7 +637,7 @@
     {
       "id": 766686,
       "title": "Improving Gemma 4 31B with SFT and GRPO under Budget Constraints",
-      "votes": 4,
+      "votes": 6,
       "comments": 0,
       "author": "conjuring92",
       "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/writeups/improving-gemma-4-31b-with-sft-and-grpo-under-budg"
@@ -657,22 +673,6 @@
       "comments": 0,
       "author": "adityachauhanx",
       "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/writeups/12-submissions-and-a-lot-of-noise"
-    },
-    {
-      "id": 766063,
-      "title": "Sharing 1,513 mined Python repair tasks from 34 repositories",
-      "votes": 0,
-      "comments": 0,
-      "author": "adilism",
-      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/766063"
-    },
-    {
-      "id": 766054,
-      "title": "251st Place (Silver) – An Honest Account of What Scored",
-      "votes": 1,
-      "comments": 0,
-      "author": "tanjil360",
-      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/writeups/251st-place-silver-an-honest-account-of-what-s"
     }
   ],
   "pipeline": [
