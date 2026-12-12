@@ -1,6 +1,6 @@
 {
-  "last_updated_utc": "2026-12-11 21:41:47 UTC",
-  "last_updated_jst": "2026-12-12 06:41:47 JST",
+  "last_updated_utc": "2026-12-12 11:41:59 UTC",
+  "last_updated_jst": "2026-12-12 20:41:59 JST",
   "active_job": null,
   "my_team": {
     "rank": 314,
@@ -629,7 +629,7 @@
     {
       "id": 764384,
       "title": "[1st place solution] On the Robustness and Integrity of SWE Benchmarks",
-      "votes": 191,
+      "votes": 192,
       "comments": 91,
       "author": "samson8",
       "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/writeups/by-yurnero-alehandreus-conor"
