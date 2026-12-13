@@ -1,6 +1,6 @@
 {
-  "last_updated_utc": "2026-12-13 03:53:21 UTC",
-  "last_updated_jst": "2026-12-13 12:53:21 JST",
+  "last_updated_utc": "2026-12-13 18:49:34 UTC",
+  "last_updated_jst": "2026-12-14 03:49:34 JST",
   "active_job": null,
   "my_team": {
     "rank": 314,
@@ -611,6 +611,14 @@
       "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/742815"
     },
     {
+      "id": 764883,
+      "title": "What Actually Improves an AI Coding Agent? 61 Experiments with Gemma 4",
+      "votes": 9,
+      "comments": 1,
+      "author": "oikantikbasu007",
+      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/writeups/what-actually-improves-an-ai-coding-agent"
+    },
+    {
       "id": 767413,
       "title": "[146th Place] : 26 Versions, Small Fixes and Experiments, and a Lucky Final Pick",
       "votes": 0,
@@ -665,14 +673,6 @@
       "comments": 0,
       "author": "martinkaranja",
       "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/766445"
-    },
-    {
-      "id": 766206,
-      "title": "Bronze solution: an untuned Gemma 4 31B agent with a focused repair workflow",
-      "votes": 0,
-      "comments": 0,
-      "author": "xuhorace",
-      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/writeups/bronze-solution-an-untuned-gemma-4-31b-agent-with"
     }
   ],
   "pipeline": [
