@@ -1,6 +1,6 @@
 {
-  "last_updated_utc": "2026-12-12 11:41:59 UTC",
-  "last_updated_jst": "2026-12-12 20:41:59 JST",
+  "last_updated_utc": "2026-12-13 03:53:21 UTC",
+  "last_updated_jst": "2026-12-13 12:53:21 JST",
   "active_job": null,
   "my_team": {
     "rank": 314,
@@ -611,8 +611,16 @@
       "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/742815"
     },
     {
+      "id": 767413,
+      "title": "[146th Place] : 26 Versions, Small Fixes and Experiments, and a Lucky Final Pick",
+      "votes": 0,
+      "comments": 0,
+      "author": "maazk10",
+      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/writeups/146th-place-solution"
+    },
+    {
       "id": 767003,
-      "title": "FAILURE MODE &  FIX: Gemma-4-31B TOKEN CONFLICT with the parser SILWN calll silently en route to vLLM server!",
+      "title": "Update 12. Dec: Gemma 4 edit calls lose one token: previous reports, calls replay & recovery skill ",
       "votes": 0,
       "comments": 0,
       "author": "habanwer",
@@ -665,14 +673,6 @@
       "comments": 0,
       "author": "xuhorace",
       "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/writeups/bronze-solution-an-untuned-gemma-4-31b-agent-with"
-    },
-    {
-      "id": 766114,
-      "title": "12 submissions and a lot of noise: what I learned tuning a Gemma 4 coding agent",
-      "votes": 0,
-      "comments": 0,
-      "author": "adityachauhanx",
-      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/writeups/12-submissions-and-a-lot-of-noise"
     }
   ],
   "pipeline": [
