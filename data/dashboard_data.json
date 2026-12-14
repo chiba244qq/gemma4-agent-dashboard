@@ -1,6 +1,6 @@
 {
-  "last_updated_utc": "2026-12-13 18:49:34 UTC",
-  "last_updated_jst": "2026-12-14 03:49:34 JST",
+  "last_updated_utc": "2026-12-14 08:29:17 UTC",
+  "last_updated_jst": "2026-12-14 17:29:17 JST",
   "active_job": null,
   "my_team": {
     "rank": 314,
@@ -653,7 +653,7 @@
     {
       "id": 766686,
       "title": "Improving Gemma 4 31B with SFT and GRPO under Budget Constraints",
-      "votes": 6,
+      "votes": 7,
       "comments": 0,
       "author": "conjuring92",
       "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/writeups/improving-gemma-4-31b-with-sft-and-grpo-under-budg"
