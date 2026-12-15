@@ -1,6 +1,6 @@
 {
-  "last_updated_utc": "2026-12-14 08:29:17 UTC",
-  "last_updated_jst": "2026-12-14 17:29:17 JST",
+  "last_updated_utc": "2026-12-15 06:04:55 UTC",
+  "last_updated_jst": "2026-12-15 15:04:55 JST",
   "active_job": null,
   "my_team": {
     "rank": 314,
@@ -613,7 +613,7 @@
     {
       "id": 764883,
       "title": "What Actually Improves an AI Coding Agent? 61 Experiments with Gemma 4",
-      "votes": 9,
+      "votes": 11,
       "comments": 1,
       "author": "oikantikbasu007",
       "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/writeups/what-actually-improves-an-ai-coding-agent"
@@ -645,7 +645,7 @@
     {
       "id": 764384,
       "title": "[1st place solution] On the Robustness and Integrity of SWE Benchmarks",
-      "votes": 192,
+      "votes": 193,
       "comments": 91,
       "author": "samson8",
       "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/writeups/by-yurnero-alehandreus-conor"
