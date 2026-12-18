@@ -1,6 +1,6 @@
 {
-  "last_updated_utc": "2026-12-18 18:37:29 UTC",
-  "last_updated_jst": "2026-12-19 03:37:29 JST",
+  "last_updated_utc": "2026-12-18 22:37:16 UTC",
+  "last_updated_jst": "2026-12-19 07:37:16 JST",
   "active_job": null,
   "my_team": {
     "rank": 314,
@@ -464,96 +464,104 @@
   "leaderboard_sample": [
     {
       "rank": 1,
-      "team_name": "yurnero x alehandreus x conor",
-      "score": 0.34,
-      "is_my_team": false
-    },
-    {
-      "rank": 2,
       "team_name": "zegggg",
       "score": 0.22,
       "is_my_team": false
     },
     {
-      "rank": 3,
+      "rank": 2,
       "team_name": "Frank G.",
       "score": 0.22,
       "is_my_team": false
     },
     {
-      "rank": 4,
+      "rank": 3,
       "team_name": "SkyeWalk",
       "score": 0.22,
       "is_my_team": false
     },
     {
-      "rank": 5,
+      "rank": 4,
       "team_name": "Neo Juan",
       "score": 0.2,
       "is_my_team": false
     },
     {
-      "rank": 6,
+      "rank": 5,
       "team_name": "[misis x msu x hse] gemmatogen",
       "score": 0.2,
       "is_my_team": false
     },
     {
-      "rank": 7,
+      "rank": 6,
       "team_name": "Duong Tran",
       "score": 0.2,
       "is_my_team": false
     },
     {
-      "rank": 8,
+      "rank": 7,
       "team_name": "pranavpoduval",
       "score": 0.2,
       "is_my_team": false
     },
     {
-      "rank": 9,
+      "rank": 8,
       "team_name": "Tensor-NX",
       "score": 0.2,
       "is_my_team": false
     },
     {
-      "rank": 10,
+      "rank": 9,
       "team_name": "EkremKutukculer",
       "score": 0.2,
       "is_my_team": false
     },
     {
-      "rank": 11,
+      "rank": 10,
       "team_name": "Shehab Anwer",
       "score": 0.2,
       "is_my_team": false
     },
     {
-      "rank": 12,
+      "rank": 11,
       "team_name": "doozyguy",
       "score": 0.2,
       "is_my_team": false
     },
     {
-      "rank": 13,
+      "rank": 12,
       "team_name": "Korokke3",
       "score": 0.2,
       "is_my_team": false
     },
     {
-      "rank": 14,
+      "rank": 13,
       "team_name": "SibamSamanta07",
       "score": 0.2,
       "is_my_team": false
     },
     {
-      "rank": 15,
+      "rank": 14,
       "team_name": "Carloscp",
+      "score": 0.2,
+      "is_my_team": false
+    },
+    {
+      "rank": 15,
+      "team_name": "AhmedZaidAbushawish",
       "score": 0.2,
       "is_my_team": false
     }
   ],
   "discussions": [
+    {
+      "id": 769860,
+      "title": "Update to the final leaderboard",
+      "votes": 1,
+      "comments": 0,
+      "author": "ashleyoldacre",
+      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/769860"
+    },
     {
       "id": 768409,
       "title": "Recap of Competition - Congratulations to the Winners!",
@@ -665,14 +673,6 @@
       "comments": 0,
       "author": "martinkaranja",
       "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/766445"
-    },
-    {
-      "id": 766206,
-      "title": "Bronze solution: an untuned Gemma 4 31B agent with a focused repair workflow",
-      "votes": 0,
-      "comments": 0,
-      "author": "xuhorace",
-      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/writeups/bronze-solution-an-untuned-gemma-4-31b-agent-with"
     }
   ],
   "pipeline": [
