@@ -1,6 +1,6 @@
 {
-  "last_updated_utc": "2026-12-18 06:12:25 UTC",
-  "last_updated_jst": "2026-12-18 15:12:25 JST",
+  "last_updated_utc": "2026-12-18 13:37:48 UTC",
+  "last_updated_jst": "2026-12-18 22:37:48 JST",
   "active_job": null,
   "my_team": {
     "rank": 314,
@@ -579,14 +579,6 @@
       "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/751104"
     },
     {
-      "id": 747519,
-      "title": "Update on \"Kaggle Error\" Submissions & Queue Delays",
-      "votes": 47,
-      "comments": 159,
-      "author": "herbison",
-      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/747519"
-    },
-    {
       "id": 748287,
       "title": "New Gemma 4 Models Available: 12B, E4B, and E2B",
       "votes": 43,
@@ -595,12 +587,12 @@
       "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/748287"
     },
     {
-      "id": 743007,
-      "title": "Welcome to the Gemma 4 Developer Agent Competition",
-      "votes": 12,
-      "comments": 12,
-      "author": "elanlearns",
-      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/743007"
+      "id": 747519,
+      "title": "Update on \"Kaggle Error\" Submissions & Queue Delays",
+      "votes": 47,
+      "comments": 159,
+      "author": "herbison",
+      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/747519"
     },
     {
       "id": 745998,
@@ -611,28 +603,20 @@
       "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/745998"
     },
     {
+      "id": 743007,
+      "title": "Welcome to the Gemma 4 Developer Agent Competition",
+      "votes": 12,
+      "comments": 12,
+      "author": "elanlearns",
+      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/743007"
+    },
+    {
       "id": 742815,
       "title": "How to get started + Competition's Official Discord",
       "votes": 8,
       "comments": 2,
       "author": "ashleyoldacre",
       "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/742815"
-    },
-    {
-      "id": 764384,
-      "title": "[1st place solution] On the Robustness and Integrity of SWE Benchmarks",
-      "votes": 193,
-      "comments": 92,
-      "author": "samson8",
-      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/writeups/by-yurnero-alehandreus-conor"
-    },
-    {
-      "id": 764883,
-      "title": "What Actually Improves an AI Coding Agent? 61 Experiments with Gemma 4",
-      "votes": 11,
-      "comments": 1,
-      "author": "oikantikbasu007",
-      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/writeups/what-actually-improves-an-ai-coding-agent"
     },
     {
       "id": 767413,
@@ -673,6 +657,22 @@
       "comments": 0,
       "author": "xiweizhou",
       "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/766595"
+    },
+    {
+      "id": 766445,
+      "title": "A 31B model beat all my prompt engineering (5117th, numbers inside)",
+      "votes": 0,
+      "comments": 0,
+      "author": "martinkaranja",
+      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/766445"
+    },
+    {
+      "id": 766206,
+      "title": "Bronze solution: an untuned Gemma 4 31B agent with a focused repair workflow",
+      "votes": 0,
+      "comments": 0,
+      "author": "xuhorace",
+      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/writeups/bronze-solution-an-untuned-gemma-4-31b-agent-with"
     }
   ],
   "pipeline": [
