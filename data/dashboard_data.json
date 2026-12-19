@@ -1,6 +1,6 @@
 {
-  "last_updated_utc": "2026-12-19 18:04:23 UTC",
-  "last_updated_jst": "2026-12-20 03:04:23 JST",
+  "last_updated_utc": "2026-12-19 21:52:05 UTC",
+  "last_updated_jst": "2026-12-20 06:52:05 JST",
   "active_job": null,
   "my_team": {
     "rank": 314,
@@ -557,15 +557,15 @@
     {
       "id": 769860,
       "title": "Update to the final leaderboard",
-      "votes": 1,
-      "comments": 6,
+      "votes": 2,
+      "comments": 7,
       "author": "ashleyoldacre",
       "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/769860"
     },
     {
       "id": 768409,
       "title": "Recap of Competition - Congratulations to the Winners!",
-      "votes": -1,
+      "votes": -2,
       "comments": 1,
       "author": "elizabethpark",
       "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/768409"
@@ -627,9 +627,17 @@
       "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/742815"
     },
     {
+      "id": 770357,
+      "title": "My full working repository: bundles, a scorer replica, an unseen-repo dev set and the results log (MIT)",
+      "votes": 0,
+      "comments": 0,
+      "author": "jarski",
+      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/770357"
+    },
+    {
       "id": 770016,
       "title": "SkyeWalk — 3rd Place Solution: Budget-Fit Gemma 4 31B Configuration",
-      "votes": 0,
+      "votes": 1,
       "comments": 1,
       "author": "skyewalk",
       "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/writeups/skyewalk-3rd-place-solution-budget-fit-gemma-4"
@@ -665,14 +673,6 @@
       "comments": 0,
       "author": "conjuring92",
       "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/writeups/improving-gemma-4-31b-with-sft-and-grpo-under-budg"
-    },
-    {
-      "id": 766595,
-      "title": "What I learned from 34 experiments: the tasks, one training signal, and what I didn't finish",
-      "votes": 0,
-      "comments": 0,
-      "author": "xiweizhou",
-      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/766595"
     }
   ],
   "pipeline": [
