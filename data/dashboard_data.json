@@ -1,6 +1,6 @@
 {
-  "last_updated_utc": "2026-12-19 01:52:35 UTC",
-  "last_updated_jst": "2026-12-19 10:52:35 JST",
+  "last_updated_utc": "2026-12-19 07:25:19 UTC",
+  "last_updated_jst": "2026-12-19 16:25:19 JST",
   "active_job": null,
   "my_team": {
     "rank": 314,
@@ -627,6 +627,14 @@
       "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/742815"
     },
     {
+      "id": 770016,
+      "title": "SkyeWalk — 3rd Place Solution: Budget-Fit Gemma 4 31B Configuration",
+      "votes": 0,
+      "comments": 0,
+      "author": "skyewalk",
+      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/writeups/skyewalk-3rd-place-solution-budget-fit-gemma-4"
+    },
+    {
       "id": 767413,
       "title": "[146th Place] : 26 Versions, Small Fixes and Experiments, and a Lucky Final Pick",
       "votes": 0,
@@ -665,14 +673,6 @@
       "comments": 0,
       "author": "xiweizhou",
       "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/766595"
-    },
-    {
-      "id": 766445,
-      "title": "A 31B model beat all my prompt engineering (5117th, numbers inside)",
-      "votes": 0,
-      "comments": 0,
-      "author": "martinkaranja",
-      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/766445"
     }
   ],
   "pipeline": [
