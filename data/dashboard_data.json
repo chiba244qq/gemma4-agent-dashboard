@@ -1,6 +1,6 @@
 {
-  "last_updated_utc": "2026-12-19 21:52:05 UTC",
-  "last_updated_jst": "2026-12-20 06:52:05 JST",
+  "last_updated_utc": "2026-12-20 00:26:14 UTC",
+  "last_updated_jst": "2026-12-20 09:26:14 JST",
   "active_job": null,
   "my_team": {
     "rank": 314,
@@ -557,7 +557,7 @@
     {
       "id": 769860,
       "title": "Update to the final leaderboard",
-      "votes": 2,
+      "votes": 0,
       "comments": 7,
       "author": "ashleyoldacre",
       "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/769860"
@@ -637,7 +637,7 @@
     {
       "id": 770016,
       "title": "SkyeWalk — 3rd Place Solution: Budget-Fit Gemma 4 31B Configuration",
-      "votes": 1,
+      "votes": 2,
       "comments": 1,
       "author": "skyewalk",
       "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/writeups/skyewalk-3rd-place-solution-budget-fit-gemma-4"
