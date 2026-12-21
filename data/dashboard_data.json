@@ -1,6 +1,6 @@
 {
-  "last_updated_utc": "2026-12-20 20:26:16 UTC",
-  "last_updated_jst": "2026-12-21 05:26:16 JST",
+  "last_updated_utc": "2026-12-21 00:09:57 UTC",
+  "last_updated_jst": "2026-12-21 09:09:57 JST",
   "active_job": null,
   "my_team": {
     "rank": 314,
@@ -587,14 +587,6 @@
       "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/751104"
     },
     {
-      "id": 748287,
-      "title": "New Gemma 4 Models Available: 12B, E4B, and E2B",
-      "votes": 43,
-      "comments": 41,
-      "author": "ryanholbrook",
-      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/748287"
-    },
-    {
       "id": 747519,
       "title": "Update on \"Kaggle Error\" Submissions & Queue Delays",
       "votes": 47,
@@ -603,12 +595,12 @@
       "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/747519"
     },
     {
-      "id": 745998,
-      "title": "Note on Code Graphs for Async Functions",
-      "votes": 7,
-      "comments": 0,
-      "author": "elanlearns",
-      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/745998"
+      "id": 748287,
+      "title": "New Gemma 4 Models Available: 12B, E4B, and E2B",
+      "votes": 43,
+      "comments": 41,
+      "author": "ryanholbrook",
+      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/748287"
     },
     {
       "id": 743007,
@@ -617,6 +609,14 @@
       "comments": 12,
       "author": "elanlearns",
       "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/743007"
+    },
+    {
+      "id": 745998,
+      "title": "Note on Code Graphs for Async Functions",
+      "votes": 7,
+      "comments": 0,
+      "author": "elanlearns",
+      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/745998"
     },
     {
       "id": 742815,
@@ -635,12 +635,28 @@
       "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/770357"
     },
     {
+      "id": 764384,
+      "title": "[1st place solution] On the Robustness and Integrity of SWE Benchmarks",
+      "votes": 193,
+      "comments": 93,
+      "author": "samson8",
+      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/writeups/by-yurnero-alehandreus-conor"
+    },
+    {
       "id": 770016,
       "title": "SkyeWalk — 3rd Place Solution: Budget-Fit Gemma 4 31B Configuration",
       "votes": 2,
       "comments": 1,
       "author": "skyewalk",
       "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/writeups/skyewalk-3rd-place-solution-budget-fit-gemma-4"
+    },
+    {
+      "id": 764883,
+      "title": "What Actually Improves an AI Coding Agent? 61 Experiments with Gemma 4",
+      "votes": 11,
+      "comments": 1,
+      "author": "oikantikbasu007",
+      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/writeups/what-actually-improves-an-ai-coding-agent"
     },
     {
       "id": 767413,
@@ -657,22 +673,6 @@
       "comments": 0,
       "author": "habanwer",
       "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/767003"
-    },
-    {
-      "id": 766914,
-      "title": "331st Place (Silver): Offline Evals, Context Tuning & Why I Dropped LoRA",
-      "votes": 0,
-      "comments": 0,
-      "author": "moonstone34",
-      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/writeups/331st-place-silver-offline-evals-context-tunin"
-    },
-    {
-      "id": 766686,
-      "title": "Improving Gemma 4 31B with SFT and GRPO under Budget Constraints",
-      "votes": 7,
-      "comments": 0,
-      "author": "conjuring92",
-      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/writeups/improving-gemma-4-31b-with-sft-and-grpo-under-budg"
     }
   ],
   "pipeline": [
