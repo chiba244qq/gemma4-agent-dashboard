@@ -1,6 +1,6 @@
 {
-  "last_updated_utc": "2026-12-21 16:36:18 UTC",
-  "last_updated_jst": "2026-12-22 01:36:18 JST",
+  "last_updated_utc": "2026-12-21 23:26:36 UTC",
+  "last_updated_jst": "2026-12-22 08:26:36 JST",
   "active_job": null,
   "my_team": {
     "rank": 314,
@@ -557,7 +557,7 @@
     {
       "id": 769860,
       "title": "Update to the final leaderboard",
-      "votes": -2,
+      "votes": -1,
       "comments": 8,
       "author": "ashleyoldacre",
       "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/769860"
