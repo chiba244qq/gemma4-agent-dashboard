@@ -1,6 +1,6 @@
 {
-  "last_updated_utc": "2026-12-21 06:50:33 UTC",
-  "last_updated_jst": "2026-12-21 15:50:33 JST",
+  "last_updated_utc": "2026-12-21 16:36:18 UTC",
+  "last_updated_jst": "2026-12-22 01:36:18 JST",
   "active_job": null,
   "my_team": {
     "rank": 314,
@@ -557,7 +557,7 @@
     {
       "id": 769860,
       "title": "Update to the final leaderboard",
-      "votes": -1,
+      "votes": -2,
       "comments": 8,
       "author": "ashleyoldacre",
       "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/769860"
@@ -660,7 +660,7 @@
     },
     {
       "id": 767413,
-      "title": "[146th Place] : 26 Versions, Small Fixes and Experiments, and a Lucky Final Pick",
+      "title": "[145th Place] : 26 Versions, Small Fixes and Experiments, and a Lucky Final Pick",
       "votes": 0,
       "comments": 0,
       "author": "maazk10",
