@@ -1,6 +1,6 @@
 {
-  "last_updated_utc": "2026-12-22 13:27:18 UTC",
-  "last_updated_jst": "2026-12-22 22:27:18 JST",
+  "last_updated_utc": "2026-12-22 20:11:37 UTC",
+  "last_updated_jst": "2026-12-23 05:11:37 JST",
   "active_job": null,
   "my_team": {
     "rank": 314,
@@ -557,7 +557,7 @@
     {
       "id": 769860,
       "title": "Update to the final leaderboard",
-      "votes": -1,
+      "votes": 0,
       "comments": 8,
       "author": "ashleyoldacre",
       "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/769860"
@@ -565,7 +565,7 @@
     {
       "id": 768409,
       "title": "Recap of Competition - Congratulations to the Winners!",
-      "votes": -1,
+      "votes": 0,
       "comments": 1,
       "author": "elizabethpark",
       "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/768409"
