@@ -1,6 +1,6 @@
 {
-  "last_updated_utc": "2026-12-25 09:51:36 UTC",
-  "last_updated_jst": "2026-12-25 18:51:36 JST",
+  "last_updated_utc": "2026-12-25 17:01:38 UTC",
+  "last_updated_jst": "2026-12-26 02:01:38 JST",
   "active_job": null,
   "my_team": {
     "rank": 314,
@@ -627,6 +627,14 @@
       "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/742815"
     },
     {
+      "id": 772474,
+      "title": "RenewableLocal LLMs:Android10Gemini4 Unlocks Surgical Gemma post.training/MATLAB",
+      "votes": 0,
+      "comments": 0,
+      "author": "frebrlghto0lho",
+      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/writeups/renewable-local-llms-gemini4-gemma-posttrainmatlab"
+    },
+    {
       "id": 770357,
       "title": "My full working repository: bundles, a scorer replica, an unseen-repo dev set and the results log (MIT)",
       "votes": 0,
@@ -665,14 +673,6 @@
       "comments": 0,
       "author": "maazk10",
       "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/writeups/146th-place-solution"
-    },
-    {
-      "id": 767003,
-      "title": "Update 12. Dec: Gemma 4 edit calls lose one token: previous reports, calls replay & recovery skill ",
-      "votes": 0,
-      "comments": 0,
-      "author": "habanwer",
-      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/767003"
     }
   ],
   "pipeline": [
