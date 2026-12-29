@@ -1,6 +1,6 @@
 {
-  "last_updated_utc": "2026-12-29 05:51:05 UTC",
-  "last_updated_jst": "2026-12-29 14:51:05 JST",
+  "last_updated_utc": "2026-12-29 14:30:09 UTC",
+  "last_updated_jst": "2026-12-29 23:30:09 JST",
   "active_job": null,
   "my_team": {
     "rank": 314,
@@ -557,7 +557,7 @@
     {
       "id": 769860,
       "title": "Update to the final leaderboard",
-      "votes": -1,
+      "votes": -2,
       "comments": 9,
       "author": "ashleyoldacre",
       "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/769860"
@@ -661,7 +661,7 @@
     {
       "id": 764883,
       "title": "What Actually Improves an AI Coding Agent? 61 Experiments with Gemma 4",
-      "votes": 11,
+      "votes": 12,
       "comments": 1,
       "author": "oikantikbasu007",
       "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/writeups/what-actually-improves-an-ai-coding-agent"
