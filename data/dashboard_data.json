@@ -1,6 +1,6 @@
 {
-  "last_updated_utc": "2026-12-30 10:16:16 UTC",
-  "last_updated_jst": "2026-12-30 19:16:16 JST",
+  "last_updated_utc": "2026-12-30 18:14:56 UTC",
+  "last_updated_jst": "2026-12-31 03:14:56 JST",
   "active_job": null,
   "my_team": {
     "rank": 314,
@@ -627,6 +627,38 @@
       "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/742815"
     },
     {
+      "id": 764648,
+      "title": "Post-competition write-up: why edit_file loses old_string, and why fixing it didn't move the LB",
+      "votes": 2,
+      "comments": 1,
+      "author": "hank0123",
+      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/764648"
+    },
+    {
+      "id": 756051,
+      "title": "Tool-call serialization issue: edit_file repeatedly emitted without old_string",
+      "votes": 2,
+      "comments": 2,
+      "author": "joeqrq",
+      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/756051"
+    },
+    {
+      "id": 766535,
+      "title": "[10th Place] For Data-Evaluative Artifacts (4DEVA): Gemma 4 Agent Experiments",
+      "votes": 0,
+      "comments": 1,
+      "author": "habanwer",
+      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/writeups/4DEVA-Gemma-4-Developer-Agent-Experiments"
+    },
+    {
+      "id": 774707,
+      "title": "2nd place solution: code and documentation",
+      "votes": 2,
+      "comments": 0,
+      "author": "beingrealfrank",
+      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/774707"
+    },
+    {
       "id": 772474,
       "title": "RenewableLocal LLMs:Android10Gemini4 Unlocks Surgical Gemma post.training/MATLAB",
       "votes": 0,
@@ -641,38 +673,6 @@
       "comments": 0,
       "author": "jarski",
       "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/770357"
-    },
-    {
-      "id": 764384,
-      "title": "[1st place solution] On the Robustness and Integrity of SWE Benchmarks",
-      "votes": 193,
-      "comments": 93,
-      "author": "samson8",
-      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/writeups/by-yurnero-alehandreus-conor"
-    },
-    {
-      "id": 770016,
-      "title": "SkyeWalk — 3rd Place Solution: Budget-Fit Gemma 4 31B Configuration",
-      "votes": 4,
-      "comments": 1,
-      "author": "skyewalk",
-      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/writeups/skyewalk-3rd-place-solution-budget-fit-gemma-4"
-    },
-    {
-      "id": 764883,
-      "title": "What Actually Improves an AI Coding Agent? 61 Experiments with Gemma 4",
-      "votes": 12,
-      "comments": 1,
-      "author": "oikantikbasu007",
-      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/writeups/what-actually-improves-an-ai-coding-agent"
-    },
-    {
-      "id": 767413,
-      "title": "[145th Place] : 26 Versions, Small Fixes and Experiments, and a Lucky Final Pick",
-      "votes": 0,
-      "comments": 0,
-      "author": "maazk10",
-      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/writeups/146th-place-solution"
     }
   ],
   "pipeline": [
