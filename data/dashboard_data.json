@@ -1,6 +1,6 @@
 {
-  "last_updated_utc": "2026-12-30 18:14:56 UTC",
-  "last_updated_jst": "2026-12-31 03:14:56 JST",
+  "last_updated_utc": "2026-12-31 00:18:37 UTC",
+  "last_updated_jst": "2026-12-31 09:18:37 JST",
   "active_job": null,
   "my_team": {
     "rank": 314,
@@ -627,6 +627,14 @@
       "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/742815"
     },
     {
+      "id": 774903,
+      "title": "2nd Place Solution for the Google - The Gemma 4 Developer Agent Competition",
+      "votes": 1,
+      "comments": 0,
+      "author": "beingrealfrank",
+      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/writeups/2nd-place-solution-for-the-google-the-gemma-4-de"
+    },
+    {
       "id": 764648,
       "title": "Post-competition write-up: why edit_file loses old_string, and why fixing it didn't move the LB",
       "votes": 2,
@@ -665,14 +673,6 @@
       "comments": 0,
       "author": "frebrlghto0lho",
       "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/writeups/renewable-local-llms-gemini4-gemma-posttrainmatlab"
-    },
-    {
-      "id": 770357,
-      "title": "My full working repository: bundles, a scorer replica, an unseen-repo dev set and the results log (MIT)",
-      "votes": 0,
-      "comments": 0,
-      "author": "jarski",
-      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/770357"
     }
   ],
   "pipeline": [
