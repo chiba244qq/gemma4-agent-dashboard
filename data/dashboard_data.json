@@ -1,6 +1,6 @@
 {
-  "last_updated_utc": "2027-01-01 10:39:35 UTC",
-  "last_updated_jst": "2027-01-01 19:39:35 JST",
+  "last_updated_utc": "2027-01-01 18:42:40 UTC",
+  "last_updated_jst": "2027-01-02 03:42:40 JST",
   "active_job": null,
   "my_team": {
     "rank": 314,
@@ -627,20 +627,20 @@
       "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/742815"
     },
     {
+      "id": 764648,
+      "title": "Post-competition write-up: why edit_file loses old_string, and why fixing it didn't move the LB",
+      "votes": 2,
+      "comments": 2,
+      "author": "hank0123",
+      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/764648"
+    },
+    {
       "id": 774903,
       "title": "2nd Place Solution for the Google - The Gemma 4 Developer Agent Competition",
       "votes": 1,
       "comments": 0,
       "author": "beingrealfrank",
       "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/writeups/2nd-place-solution-for-the-google-the-gemma-4-de"
-    },
-    {
-      "id": 764648,
-      "title": "Post-competition write-up: why edit_file loses old_string, and why fixing it didn't move the LB",
-      "votes": 2,
-      "comments": 1,
-      "author": "hank0123",
-      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/764648"
     },
     {
       "id": 756051,
